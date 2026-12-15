@@ -14,7 +14,7 @@ const postalAddress = (site) => {
 function business(site, local, pricingVisible) {
   return {
     '@context': 'https://schema.org',
-    '@type': local ? ['LocalBusiness', 'MedicalBusiness'] : 'MedicalBusiness',
+    '@type': local ? ['LocalBusiness', 'HealthAndBeautyBusiness'] : 'HealthAndBeautyBusiness',
     name: site.name,
     url: site.url,
     ...(site.phone ? { telephone: site.phone } : {}),

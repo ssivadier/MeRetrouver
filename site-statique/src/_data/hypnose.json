@@ -1,10 +1,10 @@
 {
-  "intro": "Un état de conscience modifié, très focalisé en vous, comme lorsque vous êtes plongé(e) dans un livre au point d'oublier ce qui vous entoure.",
+  "intro": "Un état de conscience modifié, très focalisé, comme lorsqu'un livre vous absorbe au point d'oublier ce qui vous entoure.",
   "explain": {
     "title": "Une explication simple",
     "paragraphs": [
-      "Pendant la séance, vous restez conscient(e) et actif(ve). C'est vous qui cherchez en vous-même les ressources dont vous disposez déjà, et qui restent souvent en sommeil. Mon rôle est de vous inviter, par mes paroles et par les histoires que je raconte.",
-      "Face à un danger réel, votre système nerveux réagit fort, et c'est utile. Mais dans nos vies sur-stimulées, ce déséquilibre a parfois besoin d'aide pour revenir à la normale. Mon approche vise à le rééquilibrer naturellement."
+      "Pendant la séance, vous gardez conscience de ce qui se passe et vous y participez pleinement. C'est vous qui cherchez en vous-même les ressources dont vous disposez déjà, et qui restent souvent en sommeil. Mon rôle est de vous y inviter, par mes paroles et par les histoires que je raconte.",
+      "Face à un danger réel, votre système nerveux réagit fort, et c'est utile. Dans nos vies très remplies, cette réaction reste parfois active bien après la situation qui l'a déclenchée. La séance offre un temps pour retrouver du calme."
     ]
   },
   "feel": {
@@ -19,18 +19,18 @@
     "items": [
       {
         "title": "Vous gardez le contrôle",
-        "short": "Vous restez conscient(e) à chaque étape.",
-        "long": "Vous restez conscient(e) à chaque étape. C'est d'ailleurs essentiel, puisque votre rôle dans l'hypnose thérapeutique est actif : c'est vous qui cherchez en vous-même les ressources cachées dont vous disposez."
+        "short": "Vous gardez conscience de chaque étape.",
+        "long": "Vous gardez conscience de chaque étape. C'est d'ailleurs essentiel, puisque vous participez activement à la séance : c'est vous qui cherchez en vous-même les ressources dont vous disposez."
       },
       {
-        "title": "Vous restez éveillé(e)",
-        "short": "Vous êtes très concentré(e), comme plongé(e) dans un livre.",
-        "long": "Vous êtes dans un état de conscience modifié, très focalisé en vous, comme lorsque vous êtes plongé(e) dans un livre au point d'oublier ce qui vous entoure."
+        "title": "Votre conscience reste en éveil",
+        "short": "Une concentration profonde, comme lorsqu'un livre vous absorbe.",
+        "long": "Vous êtes dans un état de conscience modifié, très focalisé, comme lorsqu'un livre vous absorbe au point d'oublier ce qui vous entoure."
       },
       {
         "title": "Vous restez libre",
-        "short": "Vous restez libre d'accepter ou non chaque suggestion.",
-        "long": "Vous restez maître de vos décisions. Je vous invite, par mes paroles et par l'histoire que je raconte, mais vous êtes toujours libre d'accepter ou non chaque suggestion que je fais."
+        "short": "Vous restez libre d'accepter chaque suggestion, ou de la laisser passer.",
+        "long": "Vos décisions vous appartiennent. Je vous invite, par mes paroles et par l'histoire que je raconte, et vous restez libre d'accepter chaque suggestion, ou de la laisser passer."
       }
     ]
   },
@@ -75,7 +75,7 @@
     ]
   },
   "cta": {
-    "title": "Prêt à faire le premier pas ?",
+    "title": "Envie de faire le premier pas ?",
     "text": "Une première séance pour faire le point, à {price}. Vous verrez si cette approche peut vous aider.",
     "textNoPrice": "Une première séance pour faire le point. Vous verrez si cette approche peut vous aider."
   }

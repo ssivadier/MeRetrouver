@@ -8,7 +8,7 @@
       {
         "label": "Première séance",
         "title": "Faire connaissance et découvrir l'hypnose",
-        "text": "Un temps d'échange sur vous, vos problématiques et vos motivations (anamnèse), puis une première expérimentation de l'hypnose, en douceur, pour découvrir votre monde intérieur."
+        "text": "Un temps d'échange sur vous, ce qui vous amène et ce que vous souhaitez, puis une première expérience de l'hypnose, en douceur, pour découvrir votre monde intérieur."
       },
       {
         "label": "Séances suivantes",
@@ -20,15 +20,31 @@
   "faq": [
     {
       "question": "Est-ce que je garde le contrôle pendant l'hypnose ?",
-      "answer": "Oui. Vous restez conscient(e) à chaque étape et libre d'accepter ou non chaque suggestion. C'est vous qui cherchez en vous les ressources dont vous disposez."
+      "answer": "Oui. Vous gardez conscience de chaque étape et vous restez libre d'accepter chaque suggestion, ou de la laisser passer. C'est vous qui cherchez en vous les ressources dont vous disposez."
     },
     {
       "question": "Qu'est-ce qu'on attend de moi pendant la séance ?",
       "answer": "Simplement d'accueillir ce qui se présente, à votre rythme."
     },
     {
+      "question": "Combien de séances prévoir ?",
+      "answer": "Cela dépend de chacun. Nous faisons le point à la fin de chaque séance, et vous décidez librement de la suite."
+    },
+    {
+      "question": "Que faut-il prévoir pour une séance à domicile ?",
+      "answer": "Un fauteuil ou un canapé confortable et une pièce au calme pendant une heure. Je m'occupe du reste."
+    },
+    {
+      "question": "Comment se passe une séance en visio ?",
+      "answer": "Vous vous installez confortablement, avec des écouteurs et une connexion stable. La séance se déroule comme à domicile, à la même heure et au même prix."
+    },
+    {
+      "question": "Et en cas d'imprévu ?",
+      "answer": "Prévenez-moi dès que possible par e-mail : nous trouvons ensemble un autre créneau."
+    },
+    {
       "question": "Comment prendre rendez-vous ?",
-      "answer": "Avec le bouton « Prendre RDV », ou en m'écrivant par e-mail."
+      "answer": "Les rendez-vous ouvrent en janvier 2028. Écrivez-moi dès maintenant et je vous préviens de l'ouverture."
     }
   ],
   "sessionPrice": 70,
@@ -43,7 +59,7 @@
     },
     {
       "title": "Adapté à votre rythme",
-      "description": "Pas de protocole rigidement figé. L'accompagnement s'ajuste à vous, à votre avancement et à vos besoins."
+      "description": "Un déroulé souple, qui s'ajuste à vous, à votre avancement et à vos besoins."
     }
   ],
   "modalities": [
@@ -63,7 +79,7 @@
       "Un premier échange approfondi pour comprendre votre situation, votre rythme et définir ensemble vos objectifs.",
       "Identifier vos cycles de tension et poser les premiers outils concrets de détente et de respiration.",
       "Renforcer vos ressources, dénouer les tensions installées et ancrer de nouvelles habitudes.",
-      "Consolider vos acquis pour prévenir les rechutes et repartir avec des outils durables."
+      "Consolider vos acquis et repartir avec des outils durables."
     ]
   }
 }

@@ -98,5 +98,6 @@ schema: service
 </section>
 {%- endif %}
 
-{%- set tarifsCta = { title: "Prêt à faire le premier pas ?", text: "Prenez rendez-vous pour une première séance. C'est un moment d'échange pour voir si cette approche peut vous aider." } %}
+{%- set tarifsCtaText = ("Les rendez-vous ouvrent en " + site.preLaunch.opening + ". Écrivez-moi dès maintenant : je vous préviens de l'ouverture.") if (site.preLaunch and site.preLaunch.active) else "Prenez rendez-vous pour une première séance. C'est un moment d'échange pour voir si cette approche peut vous aider." %}
+{%- set tarifsCta = { title: "Envie de faire le premier pas ?", text: tarifsCtaText } %}
 {{ ctaBlock(site, tarifsCta, 200) }}

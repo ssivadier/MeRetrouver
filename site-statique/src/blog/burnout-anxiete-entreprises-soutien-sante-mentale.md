@@ -2,20 +2,20 @@
 title: "Burn‑out et anxiété : comment les entreprises peuvent réellement soutenir votre santé mentale"
 seoTitle: "Burn-out et anxiété : le rôle de l'entreprise"
 date: "2026-11-26"
-description: "Analyse du rôle des entreprises dans la prévention du burn‑out avec conseils concrets pour salariés et managers."
+description: "Ce que votre environnement de travail peut faire pour vous, ce que vous pouvez faire dès ce soir, et quand demander de l’aide."
 image: /assets/img/blog/burnout-anxiete-entreprises-soutien-sante-mentale.webp
 ---
 ![Employé(e) détendu(e) assis(e) à son bureau, les yeux fermés, respirant profondément, avec une lumière douce filtrant par la fenêtre](/assets/img/blog/burnout-anxiete-entreprises-soutien-sante-mentale.webp)
 
 ## L'équilibre pro-perso
-Vous vous reconnaissez peut‑être dans ces scènes : vous consultez vos mails le dimanche soir, vous ramenez vos soucis du week‑end au bureau le lundi matin, vous avez l’impression que le travail continue en permanence. Vous sentez la fatigue s’accumuler, le cœur qui bat plus fort dès que le téléphone sonne, et vous vous demandez comment retrouver un peu de calme. Beaucoup de personnes vivent la même chose. Selon une enquête récente, **90 % des Français attendent de leur entreprise qu’elle s’implique concrètement dans la prévention du burn‑out**. Ce sentiment d’être compris·e dès les premières lignes est le premier pas vers un accompagnement qui vous aide à redevenir vous‑même, à retrouver de l’énergie et du plaisir au quotidien.
+Vous vous reconnaissez peut‑être dans ces scènes : vous consultez vos mails le dimanche soir, vous ramenez vos soucis du week‑end au bureau le lundi matin, vous avez l’impression que le travail continue en permanence. Vous sentez la fatigue s’accumuler, le cœur qui bat plus fort dès que le téléphone sonne, et vous vous demandez comment retrouver un peu de calme. Beaucoup de personnes vivent la même chose. Mettre des mots sur ce que vous vivez est déjà un premier pas vers un accompagnement qui vous aide à redevenir vous‑même, à retrouver de l’énergie et du plaisir au quotidien.
 
 
 
 ## Comprendre le mécanisme
-Le burn‑out va au-delà d’une charge de travail élevée. C’est une réponse physiologique et psychologique à un déséquilibre prolongé entre les exigences professionnelles et les ressources disponibles. Des études montrent que **85 % des femmes et 78 % des hommes en emploi déclarent que la fatigue accumulée au travail pèse sur leur vie personnelle**. Ce chiffre traduit une perte de récupération, un sommeil perturbé et une activation continue du système de stress (cortisol élevé). Le cerveau, en état d’hyper‑vigilance, consomme plus d’énergie, ce qui explique la sensation de « brouillard mental » et l’anxiété qui s’installe.
+Le burn‑out va au-delà d’une charge de travail élevée. C’est une réponse physiologique et psychologique à un déséquilibre prolongé entre les exigences professionnelles et les ressources disponibles. Quand la fatigue accumulée au travail déborde sur la vie personnelle, cela traduit une perte de récupération, un sommeil perturbé et une activation continue du système de stress (cortisol élevé). Le cerveau, en état d’hyper‑vigilance, consomme plus d’énergie, ce qui explique la sensation de « brouillard mental » et l’anxiété qui s’installe.
 
-Le rôle de l’entreprise est crucial : elle peut soit amplifier le stress (manque de clarté, communication agressive, absence de soutien), soit créer un cadre qui favorise la résilience. La recherche en psychologie du travail indique qu’un environnement où les salariés perçoivent un soutien social et une reconnaissance augmente de **30 %** la probabilité de développer des stratégies d’adaptation positives.
+Le rôle de l’entreprise est crucial : elle peut soit amplifier le stress (manque de clarté, communication agressive, absence de soutien), soit créer un cadre qui favorise la résilience. La recherche en psychologie du travail indique qu’un environnement où les salariés perçoivent un soutien social et une reconnaissance aide à développer des stratégies d’adaptation positives.
 
 ## Ce que vous pouvez faire – Exercice de respiration « Ancrage 4‑7‑8 »
 Vous pouvez commencer dès ce soir à réduire l’impact du stress accumulé. La technique de respiration 4‑7‑8, souvent utilisée en relaxation, agit comme un ancrage qui ramène votre attention à votre corps.

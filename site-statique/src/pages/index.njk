@@ -26,6 +26,9 @@ scripts:
     <ul class="chips">
       <li class="chip">{{ home.hero.priceLabel }}{% if pricing.showPrices %} · {{ pricing.sessionPrice | euro }}{% endif %}</li>
       <li class="chip">{{ home.hero.where }}</li>
+      {%- if site.preLaunch and site.preLaunch.active %}
+      <li class="chip">{{ home.hero.opening }}</li>
+      {%- endif %}
     </ul>
   </div>
   {{ portrait(about.photo, home.hero.caption) }}
@@ -52,6 +55,21 @@ scripts:
     <a class="card__more" href="/accompagnements/#{{ card.anchor }}">{{ card.link }} →</a>
   </article>
   {%- endfor %}
+</div>
+
+{#- 2 bis. Le domicile, concrètement (textes dans home.json, atHome) -#}
+<div class="athome reveal">
+  <p class="eyebrow">{{ home.atHome.eyebrow }}</p>
+  <h2 class="title-lg">{{ home.atHome.title }}</h2>
+  <ol class="athome__steps">
+    {%- for step in home.atHome.steps %}
+    <li class="athome__step reveal" style="--reveal-delay:{{ loop.index0 * 90 }}ms">
+      <span class="athome__num" aria-hidden="true">{{ loop.index }}</span>
+      <h3 class="title-md">{{ step.title }}</h3>
+      <p class="text">{{ step.text }}</p>
+    </li>
+    {%- endfor %}
+  </ol>
 </div>
 {% endcall %}
 

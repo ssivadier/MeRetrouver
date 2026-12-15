@@ -1742,6 +1742,98 @@ body:has(.shell > .band--closing:last-child) .site-footer::before {
   }
 }
 
+
+/* Accueil : « Comment ça se passe chez vous » (ajouté le 2026-12-15) */
+.athome {
+  margin-top: clamp(4rem, 8vw, 6rem);
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+}
+.athome__steps {
+  display: grid;
+  gap: 2.25rem;
+  margin-top: 1.75rem;
+  counter-reset: none;
+}
+.athome__step {
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+}
+.athome__num {
+  display: grid;
+  place-items: center;
+  width: 2.75rem;
+  height: 2.75rem;
+  border: 1px solid var(--copper);
+  border-radius: 50%;
+  font-family: var(--font-display);
+  font-size: 1.375rem;
+  color: var(--terracotta);
+}
+@media (min-width: 768px) {
+  .athome__steps {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 3.5rem;
+  }
+}
+
+/* Respiration : compte à rebours discret et mot de fin */
+.breath-card__count {
+  grid-area: 1 / 1;
+  z-index: 1;
+  font-family: var(--font-display);
+  font-size: 1.5rem;
+  color: var(--navy);
+  opacity: 0.75;
+  pointer-events: none;
+}
+.breath-card.is-done .breath-card__phase {
+  font-size: 1.125rem;
+  line-height: 1.5rem;
+  font-style: italic;
+  padding-inline: 0.5rem;
+}
+
+/* Test de stress : bouton et progression */
+.stress-submit {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.5rem 1.25rem;
+  margin-top: 0.5rem;
+}
+
+/* Blog : image de l'article à la une */
+.card__img {
+  width: 100%;
+  aspect-ratio: 21 / 9;
+  object-fit: cover;
+  border-radius: calc(var(--radius) - 0.5rem);
+}
+
+/* Accueil : le mot « souffler » respire une fois au chargement */
+.hero__headline em {
+  display: inline-block;
+  transform-origin: 0 70%;
+  animation: souffle 3.2s var(--ease) 0.6s both;
+}
+@keyframes souffle {
+  0% {
+    opacity: 0.3;
+    transform: scale(0.97);
+  }
+  55% {
+    opacity: 1;
+    transform: scale(1.035);
+  }
+  100% {
+    opacity: 1;
+    transform: none;
+  }
+}
+
 /* ── 10. Mouvement ────────────────────────────────────────────────────────── */
 /* Apparition au défilement (uniquement si JavaScript actif : sinon tout reste visible) */
 .js .reveal {
@@ -1809,10 +1901,10 @@ body:has(.shell > .band--closing:last-child) .site-footer::before {
   navigation: auto;
 }
 ::view-transition-old(root) {
-  animation: 0.18s var(--ease) both fade-out;
+  animation: 0.25s var(--ease) both fade-out;
 }
 ::view-transition-new(root) {
-  animation: 0.32s var(--ease) both fade-in;
+  animation: 0.45s var(--ease) both fade-in;
 }
 @keyframes fade-out {
   to {
@@ -1848,5 +1940,8 @@ body:has(.shell > .band--closing:last-child) .site-footer::before {
   .card:hover,
   .sign:hover {
     transform: none;
+  }
+  .hero__headline em {
+    animation: none;
   }
 }

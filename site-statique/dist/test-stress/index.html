@@ -31,7 +31,7 @@
   <!-- Performances : polices et feuille de style -->
   <link rel="preload" href="/assets/fonts/dm-sans-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="preload" href="/assets/fonts/newsreader-latin-opsz-normal.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="stylesheet" href="/assets/css/main.css?v=043bb652">
+  <link rel="stylesheet" href="/assets/css/main.css?v=eeea0c3c">
   <script>document.documentElement.classList.add('js')</script>
 
   <!-- Navigation instantanée : les navigateurs compatibles préchargent la page au survol -->
@@ -63,7 +63,7 @@
         <a href="/hypnose/">L&#39;hypnose</a>
         <a href="/blog/">Blog</a>
       </nav>
-      <a class="btn btn--primary " href="/contact/" data-booking>Prendre RDV</a>
+      <a class="btn btn--primary " href="mailto:contact@meretrouver.fr?subject=Ouverture%20des%20rendez-vous%20Me%20Retrouver" data-booking>Prévenez-moi de l&#39;ouverture</a>
     </div>
   </div>
 </header>
@@ -74,19 +74,18 @@
 
 <section class="band band--dusk" data-wave="b" data-wave-to="cream">
   <div class="wrap">
-    
 <div class="page-head">
   <p class="eyebrow">Évaluez votre stress</p>
   <h1 class="title-xl">Test de niveau de stress</h1>
+  <p class="text text--lead">Ce test sert simplement à poser des mots sur ce que vous ressentez. Vos réponses restent sur votre écran. Pour chaque question, répondez en pensant au dernier mois.</p>
 </div>
-
   </div>
 </section>
 
 <div class="stack">
   <form id="stress-form" class="stack" novalidate>
     <fieldset class="question">
-      <legend><span class="question__num">1.</span>Vous êtes-vous senti(e) dépassé(e) par les événements ou incapable de contrôler les choses importantes de votre vie ?</legend>
+      <legend><span class="question__num">1.</span>Avez-vous eu le sentiment que les événements vous dépassaient, ou que les choses importantes de votre vie vous échappaient ?</legend>
       <div class="choices">
         <label class="choice">
           <input type="radio" name="q0" value="0" required>
@@ -211,7 +210,7 @@
       </div>
     </fieldset>
     <fieldset class="question">
-      <legend><span class="question__num">6.</span>Avez-vous eu l’impression de ne pas avoir assez de temps pour faire ce que vous deviez faire ?</legend>
+      <legend><span class="question__num">6.</span>Avez-vous eu l’impression de manquer de temps pour tout ce que vous aviez à faire ?</legend>
       <div class="choices">
         <label class="choice">
           <input type="radio" name="q5" value="0" required>
@@ -236,7 +235,10 @@
       </div>
     </fieldset>
 
-    <button type="submit" id="stress-submit" class="btn btn--primary" disabled style="margin-top:.5rem">Voir mon résultat</button>
+    <div class="stress-submit">
+      <button type="submit" id="stress-submit" class="btn btn--primary" disabled aria-describedby="stress-progress">Voir mon résultat</button>
+      <p class="text--sm text" id="stress-progress" aria-live="polite" data-hint="Répondez aux 6 questions pour voir votre résultat." data-progress="{done} / 6 réponses">Répondez aux 6 questions pour voir votre résultat.</p>
+    </div>
   </form>
 
   <section id="stress-result" class="panel stack result" data-tone="low" tabindex="-1" aria-live="polite" hidden style="margin-top:2.5rem">
@@ -252,13 +254,13 @@
     <p class="text" data-description></p>
     <p class="text--faint">Ce test est un outil d&#39;auto-évaluation indicatif. Il ne constitue en aucun cas un diagnostic médical. En cas de doute, consultez votre médecin traitant.</p>
     <div class="actions">
-      <a class="btn btn--primary " href="/contact/" data-booking>Prendre RDV</a>
+      <a class="btn btn--primary " href="mailto:contact@meretrouver.fr?subject=Ouverture%20des%20rendez-vous%20Me%20Retrouver" data-booking>Prévenez-moi de l&#39;ouverture</a>
       <button type="button" id="stress-retry" class="btn btn--deep">Refaire le test</button>
     </div>
   </section>
 </div>
 
-<script type="application/json" id="stress-config">{"levels":[{"min":0,"max":6,"tone":"low","label":"stress faible","description":"Vous semblez plutôt serein(e) en ce moment."},{"min":7,"max":13,"tone":"mid","label":"stress modéré","description":"Quelques tensions à surveiller, pensez à des pauses régulières."},{"min":14,"max":19,"tone":"high","label":"stress élevé","description":"Il serait utile de mettre en place des stratégies de gestion du stress (sommeil, activité physique, relaxation)."},{"min":20,"max":24,"tone":"very-high","label":"stress très élevé","description":"Un accompagnement (médecin traitant, psychologue) pourrait vraiment vous aider à souffler — et à retrouver progressivement qui vous êtes."}],"max":24}</script>
+<script type="application/json" id="stress-config">{"levels":[{"min":0,"max":6,"tone":"low","label":"stress faible","description":"Votre niveau de stress semble plutôt bas en ce moment."},{"min":7,"max":13,"tone":"mid","label":"stress modéré","description":"Quelques tensions à surveiller, pensez à des pauses régulières."},{"min":14,"max":19,"tone":"high","label":"stress élevé","description":"Il serait utile de mettre en place des stratégies de gestion du stress (sommeil, activité physique, relaxation)."},{"min":20,"max":24,"tone":"very-high","label":"stress très élevé","description":"Un accompagnement (médecin traitant, psychologue) pourrait vraiment vous aider à souffler — et à retrouver progressivement qui vous êtes."}],"max":24}</script>
 
 </div>
 
@@ -292,15 +294,9 @@
     </div>
   </div>
   <p class="site-footer__notice"><strong>Sécurité et santé :</strong> ce site a un but d&#39;information et de mise en relation. Il ne remplace pas un avis médical, un suivi médical ou psychothérapeutique adapté à votre situation.</p>
-  <p class="site-footer__social">
-    <a href="https://www.youtube.com/@meretrouver" target="_blank" rel="noopener noreferrer" aria-label="Chaîne YouTube Me Retrouver">
-      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M23.498 6.186a3.016 3.016 0 0 0-2.122-2.136C19.505 3.546 12 3.546 12 3.546s-7.505 0-9.377.504A3.017 3.017 0 0 0 .502 6.186C0 8.07 0 12 0 12s0 3.93.502 5.814a3.016 3.016 0 0 0 2.122 2.136c1.871.504 9.376.504 9.376.504s7.505 0 9.377-.504a3.015 3.015 0 0 0 2.122-2.136C24 15.93 24 12 24 12s0-3.93-.502-5.814zM9.545 15.568V8.432L15.818 12l-6.273 3.568z"/></svg>
-      YouTube
-    </a>
-  </p>
 </footer>
 
   <script src="/assets/js/main.js?v=11c072b1" defer></script>
-  <script src="/assets/js/stress-test.js?v=8eff043a" defer></script>
+  <script src="/assets/js/stress-test.js?v=fa53fc10" defer></script>
 </body>
 </html>

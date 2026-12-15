@@ -15,8 +15,18 @@
   const answered = () => [...questions].every((q) => q.querySelector('input:checked'));
   const score = () => [...form.querySelectorAll('input:checked')].reduce((sum, i) => sum + Number(i.value), 0);
 
+  // Progression : « 3 / 6 réponses », puis le bouton s'active
+  const progress = document.getElementById('stress-progress');
+  const showProgress = () => {
+    const done = [...questions].filter((q) => q.querySelector('input:checked')).length;
+    if (progress) {
+      progress.textContent = done === 0 ? progress.dataset.hint : progress.dataset.progress.replace('{done}', done);
+    }
+  };
+
   form.addEventListener('change', () => {
     submit.disabled = !answered();
+    showProgress();
   });
 
   form.addEventListener('submit', (e) => {
@@ -35,6 +45,7 @@
 
     form.classList.add('form--locked');
     submit.hidden = true;
+    if (progress) progress.hidden = true;
     result.hidden = false;
     // Lance la transition de la barre après l'affichage
     requestAnimationFrame(() => {
@@ -51,6 +62,8 @@
     result.querySelector('.meter__bar').style.width = '0';
     submit.hidden = false;
     submit.disabled = true;
+    if (progress) progress.hidden = false;
+    showProgress();
     form.scrollIntoView({ behavior: 'smooth', block: 'start' });
   });
 })();

@@ -29,7 +29,6 @@
     "Sa 09:00-18:00"
   ],
   "sameAs": [],
-  "youtube": "https://www.youtube.com/@meretrouver",
   "themeColor": "#0d2c40",
   "ogImage": "/assets/img/og-default.png",
   "nav": [
@@ -75,5 +74,11 @@
     }
   ],
   "disclaimer": "Cet accompagnement ne se substitue pas à un suivi médical ou psychologique si nécessaire.",
-  "footerNotice": "ce site a un but d'information et de mise en relation. Il ne remplace pas un avis médical, un suivi médical ou psychothérapeutique adapté à votre situation."
+  "footerNotice": "ce site a un but d'information et de mise en relation. Il ne remplace pas un avis médical, un suivi médical ou psychothérapeutique adapté à votre situation.",
+  "preLaunch": {
+    "active": true,
+    "opening": "janvier 2028",
+    "label": "Prévenez-moi de l'ouverture",
+    "subject": "Ouverture des rendez-vous Me Retrouver"
+  }
 }

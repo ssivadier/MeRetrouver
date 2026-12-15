@@ -6,14 +6,15 @@
     "text": "Des pensées qui tournent le soir, des nuits trop courtes, une liste qui s'allonge chaque jour, au travail comme à la maison : l'hypnose offre un temps de détente pour relâcher la pression, à votre rythme. Je me déplace chez vous en soirée ou le samedi, ou nous nous retrouvons en visio.",
     "priceLabel": "Séance d'1 h, chez vous ou en visio",
     "where": "Pessac et 15 km alentour",
-    "caption": "Praticien en hypnose, à domicile autour de Pessac ou en visio"
+    "caption": "Praticien en hypnose, à domicile autour de Pessac ou en visio",
+    "opening": "Rendez-vous à partir de janvier 2028"
   },
   "situations": {
     "title": "Vous vous reconnaissez ?",
     "cards": [
       {
         "title": "Une tête qui tourne en continu",
-        "text": "Le travail, les enfants, les repas, les rendez-vous à ne pas oublier : même le soir, la liste continue de tourner.",
+        "text": "Le travail, les enfants, les repas, les rendez-vous à retenir : même le soir, la liste continue de tourner.",
         "anchor": "stress-charge-mentale",
         "link": "Stress et charge mentale"
       },
@@ -31,21 +32,40 @@
       }
     ]
   },
+  "atHome": {
+    "eyebrow": "À domicile",
+    "title": "Comment ça se passe chez vous",
+    "steps": [
+      {
+        "title": "Vous choisissez le moment",
+        "text": "Un soir de semaine, une fois la journée bouclée, ou le samedi. En visio, les horaires sont les mêmes."
+      },
+      {
+        "title": "Je viens chez vous",
+        "text": "Un fauteuil ou un canapé, une pièce au calme pendant une heure : c'est tout ce qu'il faut. La séance vient à vous, dans votre cadre."
+      },
+      {
+        "title": "Le calme se prolonge",
+        "text": "La séance terminée, vous êtes déjà chez vous : vous pouvez rester dans cette détente aussi longtemps que vous le souhaitez."
+      }
+    ]
+  },
   "feel": {
     "eyebrow": "En séance",
     "paragraphs": [
-      "Un état de focalisation intense, un peu comme quand on est absorbé par un livre et qu'on oublie tout ce qui nous entoure. Ici, ce qui vous absorbe, c'est l'espace de votre inconscient.",
-      "Vous restez conscient(e) et actif(ve). Les sensations sont propres à chacun et varient selon les jours, les humeurs."
+      "Un état de concentration profonde et agréable, comme lorsqu'un bon livre vous absorbe. Vous gardez conscience de ce qui vous entoure, et chaque séance se vit à sa façon."
     ],
     "link": "Comprendre l'hypnose"
   },
   "breath": {
     "title": "Respirez avec moi",
     "hint": "Suivez le cercle : il grandit quand vous inspirez, il se referme quand vous expirez.",
-    "idle": "Prêt ?",
+    "idle": "On commence ?",
     "inhale": "Inspirez",
     "exhale": "Expirez",
     "start": "Commencer",
-    "stop": "Arrêter"
+    "stop": "Arrêter",
+    "done": "Une minute rien que pour vous. Recommencez quand vous voulez.",
+    "cycles": 6
   }
 }

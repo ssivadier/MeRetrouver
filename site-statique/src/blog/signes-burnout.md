@@ -1,13 +1,13 @@
 ---
-title: "Comment savoir si je suis en burnout ?"
+title: "Comment savoir si je suis en burn‑out ?"
 date: "2026-07-28"
 description: "Les 5 signes qui distinguent un simple stress d'un véritable épuisement professionnel, et pourquoi il est important de réagir."
 ---
-Le burnout arrive progressivement. Il s'installe progressivement, souvent discrètement. Voici comment reconnaître les signes avant qu'il ne devienne trop difficile à gérer.
+Le burn‑out s'installe progressivement, souvent discrètement. Voici comment reconnaître les signes tant qu'il est encore temps d'agir en douceur.
 
 ## 1. La fatigue qui persiste malgré le repos
 
-C'est bien plus qu'une fatigue de fin de semaine. C'est un épuisement qui persiste même après des jours de repos, des vacances, ou des week-ends prolongés. Vous vous réveillez déjà fatigué(e).
+C'est bien plus qu'une fatigue de fin de semaine. C'est un épuisement qui persiste même après des jours de repos, des vacances, ou des week-ends prolongés. Dès le réveil, la fatigue est déjà là.
 
 ## 2. Le détachement émotionnel
 

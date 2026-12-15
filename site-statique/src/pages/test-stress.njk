@@ -29,7 +29,10 @@ scripts:
     </fieldset>
     {%- endfor %}
 
-    <button type="submit" id="stress-submit" class="btn btn--primary" disabled style="margin-top:.5rem">Voir mon résultat</button>
+    <div class="stress-submit">
+      <button type="submit" id="stress-submit" class="btn btn--primary" disabled aria-describedby="stress-progress">Voir mon résultat</button>
+      <p class="text--sm text" id="stress-progress" aria-live="polite" data-hint="{{ stressTest.hint | replace('{n}', stressTest.questions.length) }}" data-progress="{{ stressTest.progress | replace('{n}', stressTest.questions.length) }}">{{ stressTest.hint | replace('{n}', stressTest.questions.length) }}</p>
+    </div>
   </form>
 
   <section id="stress-result" class="panel stack result" data-tone="low" tabindex="-1" aria-live="polite" hidden style="margin-top:2.5rem">

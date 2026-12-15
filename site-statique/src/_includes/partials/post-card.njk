@@ -1,5 +1,8 @@
 {#- Carte d'article de blog. Variable attendue : `post` (+ `featured` optionnel) -#}
-<a href="{{ post.url }}" class="card card--blue card--link">
+<a href="{{ post.url }}" class="card card--blue card--link{% if featured and post.data.image %} card--featured{% endif %}">
+  {%- if featured and post.data.image %}
+  <img class="card__img" src="{{ post.data.image }}" alt="" loading="lazy" decoding="async">
+  {%- endif %}
   <div class="meta">
     <time datetime="{{ post.date | dateIso }}">{{ post.date | dateFr }}</time>
     <span aria-hidden="true">·</span>

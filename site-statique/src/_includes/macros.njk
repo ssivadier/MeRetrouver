@@ -10,7 +10,9 @@
     ===================================================================== -#}
 
 {% macro booking(site, extraClass="") -%}
-{%- if site.bookingUrl -%}
+{%- if site.preLaunch and site.preLaunch.active -%}
+<a class="btn btn--primary {{ extraClass }}" href="mailto:{{ site.email }}?subject={{ site.preLaunch.subject | urlencode }}" data-booking>{{ site.preLaunch.label }}</a>
+{%- elif site.bookingUrl -%}
 <a class="btn btn--primary {{ extraClass }}" href="{{ site.bookingUrl }}" target="_blank" rel="noopener noreferrer" data-booking>Prendre RDV</a>
 {%- else -%}
 <a class="btn btn--primary {{ extraClass }}" href="/contact/" data-booking>Prendre RDV</a>
@@ -25,16 +27,19 @@
 </section>
 {%- endmacro %}
 
-{% macro pageHeader(eyebrow, title, text="") -%}
-{% call band("dusk", "b", "cream") %}
+{#- Le bloc est écrit en entier ici (sans {% call band %}) : dans un bloc call, Nunjucks ne voyait pas le texte d'introduction, qui n'était jamais affiché (corrigé le 2026-12-15). -#}
+{% macro pageHeader(eyebrow, title, lead="") -%}
+<section class="band band--dusk" data-wave="b" data-wave-to="cream">
+  <div class="wrap">
 <div class="page-head">
   <p class="eyebrow">{{ eyebrow }}</p>
   <h1 class="title-xl">{{ title }}</h1>
-  {%- if text %}
-  <p class="text text--lead">{{ text }}</p>
+  {%- if lead %}
+  <p class="text text--lead">{{ lead }}</p>
   {%- endif %}
 </div>
-{% endcall %}
+  </div>
+</section>
 {%- endmacro %}
 
 {% macro portrait(photo, caption="") -%}

@@ -2,7 +2,7 @@
 title: "Sommeil et stress : comprendre les liens entre les nuits difficiles et l'anxiété"
 seoTitle: "Sommeil et stress : les liens avec l'anxiété"
 date: "2026-07-29"
-description: "Découvrez comment le manque de sommeil peut impacter votre santé mentale et apprenez des stratégies pour améliorer la qualité de votre sommeil"
+description: "Comment le manque de sommeil pèse sur votre équilibre, et des repères simples pour retrouver des nuits plus reposantes."
 image: /assets/img/blog/sommeil-et-stress-comprendre-les-liens.webp
 ---
 ![Personne anxieuse assise au bord de son lit la nuit, regard inquiet](/assets/img/blog/sommeil-et-stress-comprendre-les-liens.webp)
