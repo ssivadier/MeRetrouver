@@ -1,10 +1,3 @@
-export type ServiceMethod = {
-  name: string;
-  evidence: 'preuve solide' | 'preuve plus limitée';
-  keyResult: string;
-  studyLink?: string;
-};
-
 export type Service = {
   anchor: string;
   title: string;
@@ -77,26 +70,5 @@ export const services: Service[] = [
       'Un sentiment de sécurité qui revient peu à peu',
       'Retrouver confiance en vous, et dans les autres',
     ],
-  },
-];
-
-export const supportingMethods: ServiceMethod[] = [
-  {
-    name: 'Hypnose',
-    evidence: 'preuve solide',
-    keyResult: 'Réduction mesurée du stress perçu et des tensions (g = 0.96, Barrios et al.)',
-    studyLink: '/methodes#hypnose',
-  },
-  {
-    name: 'Cohérence cardiaque',
-    evidence: 'preuve solide',
-    keyResult: 'Amélioration de la variabilité cardiaque et régulation du système nerveux (g = 0.83)',
-    studyLink: '/methodes#coherence',
-  },
-  {
-    name: 'Rythmes binauraux',
-    evidence: 'preuve plus limitée',
-    keyResult: 'Complément de confort sensoriel pendant les séances (g = 0.45)',
-    studyLink: '/methodes#binauraux',
   },
 ];

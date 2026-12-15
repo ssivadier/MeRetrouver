@@ -1,0 +1,31 @@
+---
+layout: layouts/page.njk
+permalink: /temoignages/
+noindex: true
+breadcrumb: Témoignages
+title: Témoignages — séances d'hypnose à Pessac
+description: "Témoignages de séances d'hypnose à Pessac : stress, sommeil, retrouver son équilibre."
+---
+{% from "macros.njk" import ctaBlock, pageHeader %}
+
+{{ pageHeader("Témoignages", "Témoignages de personnes accompagnées", "Des retours d'expérience sur les séances d'hypnose à Pessac.") }}
+
+<section class="grid grid--testimonials reveal" style="--reveal-delay:100ms; gap:1.5rem">
+  {%- for t in testimonials %}
+  <article class="card card--blue" style="border-top-width:1px; gap:1rem">
+    <div class="testimonial__head">
+      <div class="avatar" aria-hidden="true">{{ t.initials }}</div>
+      <div>
+        <p class="testimonial__name">{{ t.name }}</p>
+        <p class="testimonial__rating">Note : {{ t.rating }}/5</p>
+      </div>
+    </div>
+    <p class="text text--sm">“{{ t.quote }}”</p>
+    {%- if t.note %}
+    <p class="testimonial__note">{{ t.note }}</p>
+    {%- endif %}
+  </article>
+  {%- endfor %}
+</section>
+
+{{ ctaBlock(site, cta, 150) }}

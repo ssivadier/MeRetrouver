@@ -1,0 +1,11 @@
+{#- Carte d'article de blog. Variable attendue : `post` (+ `featured` optionnel) -#}
+<a href="{{ post.url }}" class="card card--blue card--link">
+  <div class="meta">
+    <time datetime="{{ post.date | dateIso }}">{{ post.date | dateFr }}</time>
+    <span aria-hidden="true">·</span>
+    <span>{{ post.templateContent | readingTime }}</span>
+  </div>
+  <h{{ "2" if featured else "3" }} class="{{ 'title-lg' if featured else 'title-md' }}">{{ post.data.title }}</h{{ "2" if featured else "3" }}>
+  <p class="text--sm text">{{ post.data.description }}</p>
+  <span class="card__more">Lire la suite →</span>
+</a>

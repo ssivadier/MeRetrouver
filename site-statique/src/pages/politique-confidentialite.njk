@@ -1,0 +1,49 @@
+---
+layout: layouts/page.njk
+shell: shell--medium
+permalink: /politique-confidentialite/
+title: Politique de confidentialité
+description: Politique de confidentialité du site Me Retrouver — données collectées, finalités, durée de conservation et droits RGPD.
+---
+{% from "macros.njk" import pageHeader %}
+
+{{ pageHeader("Politique de confidentialité", "Politique de confidentialité", "Cette politique a pour objet d’informer les visiteurs du site sur la manière dont leurs données personnelles sont collectées, utilisées, conservées et protégées.") }}
+
+<section class="panel stack reveal" style="--reveal-delay:60ms">
+  <h2 class="title-lg">Responsable du traitement</h2>
+  <ul class="stack-sm text">
+    <li>Responsable du traitement : {{ legal.controller.name }}</li>
+    <li>Contact : <a href="mailto:{{ site.email }}">{{ site.email }}</a></li>
+    <li>Adresse : {{ legal.controller.address }}</li>
+  </ul>
+</section>
+
+<section class="panel stack reveal" style="--reveal-delay:80ms">
+  <h2 class="title-lg">Données collectées</h2>
+  <p class="text">Lorsque vous me contactez par e-mail ou par téléphone, les données suivantes peuvent être collectées : nom, prénom, adresse e-mail, numéro de téléphone, objet et contenu de votre message. Les données peuvent également être collectées lorsque vous utilisez les boutons de prise de rendez-vous ou d’autres moyens de contact mis à disposition sur le site.</p>
+</section>
+
+<section class="panel stack reveal" style="--reveal-delay:100ms">
+  <h2 class="title-lg">Finalités</h2>
+  <p class="text">Les données collectées sont utilisées pour répondre aux demandes de contact, organiser une prise de rendez-vous, traiter des demandes d’information ou de suivi, et assurer la bonne gestion des échanges avec les visiteurs.</p>
+</section>
+
+<section class="panel stack reveal" style="--reveal-delay:120ms">
+  <h2 class="title-lg">Base légale</h2>
+  <p class="text">Le traitement est fondé sur l’exécution d’une demande de contact ou d’un intérêt légitime à la bonne gestion de l’échange, dans le respect du cadre RGPD. Si le traitement est nécessaire à l’exécution d’une prestation ou d’un rendez-vous, la base légale peut reposer sur l’exécution d’un contrat ou d’une mission de service.</p>
+</section>
+
+<section class="panel stack reveal" style="--reveal-delay:140ms">
+  <h2 class="title-lg">Durée de conservation</h2>
+  <p class="text">Les données collectées lors de vos échanges (e-mail, téléphone, prise de rendez-vous) sont conservées pendant une durée limitée, correspondant au temps nécessaire au traitement de la demande et, si nécessaire, à la gestion de la relation commerciale ou d’accompagnement. Les durées exactes seront précisées dans la version finale, selon votre pratique et vos obligations internes.</p>
+</section>
+
+<section class="panel stack reveal" style="--reveal-delay:160ms">
+  <h2 class="title-lg">Droits des personnes</h2>
+  <p class="text">Conformément au RGPD, vous disposez d’un droit d’accès, de rectification, d’effacement, d’opposition, de limitation et de portabilité sur vos données personnelles. Pour exercer ces droits, vous pouvez contacter le responsable du traitement à l’adresse mentionnée ci-dessus.</p>
+</section>
+
+<section class="panel stack reveal" style="--reveal-delay:180ms">
+  <h2 class="title-lg">Destinataires et transferts</h2>
+  <p class="text">Les données peuvent être traitées par des prestataires techniques ou de messagerie, dans le respect de leurs obligations de confidentialité et de sécurité. Les informations exactes seront complétées selon vos prestataires réels.</p>
+</section>

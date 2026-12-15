@@ -1,0 +1,21 @@
+{
+  "eyebrow": "Évaluez votre stress",
+  "title": "Test de niveau de stress",
+  "intro": "Ce test sert simplement à poser des mots sur ce que vous ressentez. Vos réponses restent sur votre écran. Pour chaque question, répondez en pensant au dernier mois.",
+  "disclaimer": "Ce test est un outil d'auto-évaluation indicatif. Il ne constitue en aucun cas un diagnostic médical. En cas de doute, consultez votre médecin traitant.",
+  "labels": ["Jamais", "Rarement", "Parfois", "Souvent", "Très souvent"],
+  "questions": [
+    "Vous êtes-vous senti(e) dépassé(e) par les événements ou incapable de contrôler les choses importantes de votre vie ?",
+    "Avez-vous eu du mal à vous détendre ou à \"décrocher\" mentalement, même pendant vos temps libres ?",
+    "Avez-vous ressenti de l’irritabilité ou de la nervosité plus fréquemment que d’habitude ?",
+    "Avez-vous eu des difficultés à dormir (endormissement, réveils nocturnes, sommeil non réparateur) liées à des soucis ou des pensées qui tournent en boucle ?",
+    "Avez-vous ressenti des tensions physiques (maux de tête, mâchoires serrées, douleurs au ventre ou au dos) liées, selon vous, à la tension ?",
+    "Avez-vous eu l’impression de ne pas avoir assez de temps pour faire ce que vous deviez faire ?"
+  ],
+  "levels": [
+    { "min": 0, "max": 6, "tone": "low", "label": "stress faible", "description": "Vous semblez plutôt serein(e) en ce moment." },
+    { "min": 7, "max": 13, "tone": "mid", "label": "stress modéré", "description": "Quelques tensions à surveiller, pensez à des pauses régulières." },
+    { "min": 14, "max": 19, "tone": "high", "label": "stress élevé", "description": "Il serait utile de mettre en place des stratégies de gestion du stress (sommeil, activité physique, relaxation)." },
+    { "min": 20, "max": 24, "tone": "very-high", "label": "stress très élevé", "description": "Un accompagnement (médecin traitant, psychologue) pourrait vraiment vous aider à souffler — et à retrouver progressivement qui vous êtes." }
+  ]
+}

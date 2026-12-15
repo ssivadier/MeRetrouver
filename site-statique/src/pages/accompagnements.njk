@@ -1,0 +1,53 @@
+---
+layout: layouts/page.njk
+permalink: /accompagnements/
+title: "Stress, charge mentale, sommeil, trac : séances d'hypnose à Pessac"
+seoTitle: "Stress, sommeil, trac : hypnose à Pessac"
+description: "Trois situations, une même approche : faire redescendre la pression et repartir avec un outil de détente. À domicile autour de Pessac ou en visio."
+---
+{% from "macros.njk" import ctaBlock, pageHeader %}
+
+{{ pageHeader(
+  "Mes accompagnements",
+  "Séances d'hypnose à Pessac",
+  "Chaque accompagnement s'adapte à votre histoire et à vos besoins, dans un espace d'écoute bienveillant où vous avancez à votre rythme. Vous venez simplement comme vous êtes."
+) }}
+
+<div class="actions reveal" style="--reveal-delay:50ms"><a href="/test-stress/" class="btn btn--secondary">Estimer mon niveau de stress</a></div>
+
+{%- for service in services %}
+<section class="panel service reveal" id="{{ service.anchor }}" style="--reveal-delay:{{ 100 + loop.index0 * 100 }}ms">
+  <div class="stack-sm">
+    <h2 class="title-lg">{{ service.title }}</h2>
+    <p class="text">{{ service.intro }}</p>
+  </div>
+  <div class="inset" style="margin-top:1.5rem">
+    <div class="service__cols{% if not service.stats %} service__cols--single{% endif %}">
+      <div>
+        <h3>Vous vous reconnaissez ?</h3>
+        <ul class="dot-list dot-list--peach dot-list--compact" style="margin-top:.75rem">
+          {%- for sign in service.signs %}
+          <li>{{ sign }}</li>
+          {%- endfor %}
+        </ul>
+      </div>
+      {#- Bloc masqué tant que les chiffres n'ont pas de source : renommer statsASourcer en stats dans services.json pour le réafficher -#}
+      {%- if service.stats %}
+      <div>
+        <h3>En chiffres</h3>
+        <ul class="dot-list dot-list--compact" style="margin-top:.75rem">
+          {%- for stat in service.stats %}
+          <li>{{ stat }}</li>
+          {%- endfor %}
+        </ul>
+      </div>
+      {%- endif %}
+    </div>
+    <p class="service__outcomes"><strong>Ce que vous pouvez retrouver :</strong> {{ service.outcomes | join(" · ") }}</p>
+  </div>
+</section>
+{%- endfor %}
+
+<p class="text reveal" style="--reveal-delay:{{ 100 + services.length * 100 }}ms; text-align:center">Une autre situation vous pèse ? <a href="/contact/">Écrivez-moi</a> : je vous dirai honnêtement si je peux vous accompagner, ou vers qui vous orienter.</p>
+
+{{ ctaBlock(site, cta, 150 + services.length * 100) }}

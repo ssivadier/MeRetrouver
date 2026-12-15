@@ -1,14 +1,9 @@
 "use client";
 
-import * as Sentry from '@sentry/nextjs';
 import NextErrorComponent from 'next/error';
-import { useEffect } from 'react';
 
-export default function GlobalError({ error }: { error: Error & { digest?: string } }) {
-  useEffect(() => {
-    Sentry.captureException(error);
-  }, [error]);
-
+// Le suivi d'erreurs Sentry a été retiré pour l'hébergement statique.
+export default function GlobalError() {
   return (
     <html lang="fr">
       <body>

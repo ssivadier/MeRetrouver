@@ -1,0 +1,16 @@
+---
+layout: layouts/page.njk
+permalink: /404.html
+title: Page introuvable
+description: La page que vous cherchez a peut-être changé d'adresse.
+noindex: true
+noBreadcrumb: true
+eleventyExcludeFromCollections: true
+---
+{% from "macros.njk" import pageHeader %}
+
+{{ pageHeader("Page introuvable", "Oups, cette page a changé d'adresse", "La page que vous cherchez a peut-être été déplacée. Les liens ci-dessous vous ramènent au site.") }}
+
+<div class="actions">
+  <a href="/" class="btn btn--primary">Retour à l'accueil</a>
+</div>

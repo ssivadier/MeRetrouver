@@ -32,7 +32,6 @@ export const sitemapRoutes = [
   '',
   '/qui-suis-je',
   '/accompagnements',
-  '/methodes',
   '/temoignages',
   '/test-stress',
   '/tarifs',

@@ -1,0 +1,14 @@
+{#- Respiration guidée « Respirez avec moi » : textes dans home.json (breath), comportement dans assets/js/breathing.js.
+    Invisible sans JavaScript (voir .breath-card dans main.css). -#}
+<div class="breath-card reveal" style="--reveal-delay:120ms" data-breath
+     data-idle="{{ home.breath.idle }}" data-inhale="{{ home.breath.inhale }}" data-exhale="{{ home.breath.exhale }}"
+     data-start="{{ home.breath.start }}" data-stop="{{ home.breath.stop }}">
+  <h3 class="breath-card__title">{{ home.breath.title }}</h3>
+  <p class="breath-card__hint">{{ home.breath.hint }}</p>
+  <div class="breath-card__stage">
+    <span class="breath-card__halo" aria-hidden="true"></span>
+    <span class="breath-card__orb" aria-hidden="true"></span>
+    <p class="breath-card__phase" role="status" aria-live="polite" data-breath-phase>{{ home.breath.idle }}</p>
+  </div>
+  <button type="button" class="btn btn--secondary" data-breath-toggle>{{ home.breath.start }}</button>
+</div>

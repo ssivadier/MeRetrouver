@@ -1,0 +1,69 @@
+{
+  "showPrices": true,
+  "showPackage": false,
+  "process": {
+    "title": "Le déroulement des séances",
+    "intro": "Chaque séance dure 1 heure, à votre rythme, avec un déroulé ajusté à vous.",
+    "steps": [
+      {
+        "label": "Première séance",
+        "title": "Faire connaissance et découvrir l'hypnose",
+        "text": "Un temps d'échange sur vous, vos problématiques et vos motivations (anamnèse), puis une première expérimentation de l'hypnose, en douceur, pour découvrir votre monde intérieur."
+      },
+      {
+        "label": "Séances suivantes",
+        "title": "Explorer vos ressources",
+        "text": "Vous explorez vos ressources calmement, avec mon aide. Il suffit d'accueillir ce qui vient."
+      }
+    ]
+  },
+  "faq": [
+    {
+      "question": "Est-ce que je garde le contrôle pendant l'hypnose ?",
+      "answer": "Oui. Vous restez conscient(e) à chaque étape et libre d'accepter ou non chaque suggestion. C'est vous qui cherchez en vous les ressources dont vous disposez."
+    },
+    {
+      "question": "Qu'est-ce qu'on attend de moi pendant la séance ?",
+      "answer": "Simplement d'accueillir ce qui se présente, à votre rythme."
+    },
+    {
+      "question": "Comment prendre rendez-vous ?",
+      "answer": "Avec le bouton « Prendre RDV », ou en m'écrivant par e-mail."
+    }
+  ],
+  "sessionPrice": 70,
+  "benefits": [
+    {
+      "title": "1 heure complète",
+      "description": "Un temps dédié uniquement à vous. Écoute, échange et travail concret, dans un cadre calme et bienveillant."
+    },
+    {
+      "title": "Un premier rendez-vous pour faire connaissance",
+      "description": "Faire le point ensemble, comprendre votre situation, et voir si cette approche vous convient. Vous décidez librement de la suite."
+    },
+    {
+      "title": "Adapté à votre rythme",
+      "description": "Pas de protocole rigidement figé. L'accompagnement s'ajuste à vous, à votre avancement et à vos besoins."
+    }
+  ],
+  "modalities": [
+    "Chez vous, dans un rayon de 15 km autour de Pessac, le soir (mardi, jeudi, vendredi) ou le samedi.",
+    "En visio, aux mêmes horaires.",
+    "Même prix dans les deux cas, déplacement compris."
+  ],
+  "package": {
+    "name": "Parcours stress",
+    "tagline": "Un accompagnement structuré sur 4 séances pour retrouver un équilibre.",
+    "sessions": 4,
+    "price": 240,
+    "perSession": 60,
+    "savings": 40,
+    "savingsPercent": 14,
+    "steps": [
+      "Un premier échange approfondi pour comprendre votre situation, votre rythme et définir ensemble vos objectifs.",
+      "Identifier vos cycles de tension et poser les premiers outils concrets de détente et de respiration.",
+      "Renforcer vos ressources, dénouer les tensions installées et ancrer de nouvelles habitudes.",
+      "Consolider vos acquis pour prévenir les rechutes et repartir avec des outils durables."
+    ]
+  }
+}

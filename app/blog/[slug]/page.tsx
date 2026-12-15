@@ -9,6 +9,9 @@ import { YouTubeVideo } from '@/components/blog/YouTubeVideo';
 
 type Props = { params: Promise<{ slug: string }> };
 
+// Export statique : seules les pages listées par generateStaticParams existent.
+export const dynamicParams = false;
+
 export async function generateStaticParams() {
   return getAllPosts().map((post) => ({ slug: post.slug }));
 }

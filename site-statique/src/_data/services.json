@@ -1,0 +1,50 @@
+[
+  {
+    "anchor": "stress-charge-mentale",
+    "title": "Stress et charge mentale",
+    "intro": "Concilier le travail, les enfants, la maison, les proches… On tient parce qu'il le faut, en repoussant souvent le moment pour soi. Le soir, la tête continue de tourner ; le week-end devient trop court pour récupérer. Père d'une famille nombreuse, avec une vie professionnelle prenante, je connais ces périodes où tout s'accumule. En séance, vous prenez un temps rien que pour vous, pour relâcher la tension, et vous pouvez repartir avec un exercice simple d'auto-hypnose, à refaire quand vous en avez besoin.",
+    "signs": [
+      "Difficulté à décrocher, même le soir ou le week-end",
+      "Irritabilité, impatience, impression de saturer",
+      "Charge mentale : penser à tout, pour tout le monde"
+    ],
+    "statsASourcer": [],
+    "outcomes": [
+      "Un vrai moment pour vous",
+      "Un peu plus de recul face à ce qui vous tend",
+      "Un outil de détente que vous gardez pour vous"
+    ]
+  },
+  {
+    "anchor": "sommeil",
+    "title": "Retrouver le sommeil",
+    "intro": "Le stress se voit souvent d'abord la nuit : un endormissement qui tarde, des réveils où les pensées repartent, un sommeil peu réparateur. L'hypnose est un moment de détente profonde qui aide à relâcher la tension et à préparer le terrain pour des nuits plus calmes. Si vos troubles du sommeil durent, parlez-en aussi à votre médecin.",
+    "signs": [
+      "Pensées qui tournent au moment de s'endormir",
+      "Réveils nocturnes ou trop matinaux",
+      "Fatigue au réveil, même après une nuit complète"
+    ],
+    "statsASourcer": [],
+    "outcomes": [
+      "Un rituel de détente pour le soir",
+      "Des pensées qui ralentissent au coucher",
+      "Des matins moins lourds"
+    ]
+  },
+  {
+    "anchor": "trac-changements",
+    "title": "Trac et périodes de changement",
+    "intro": "Une prise de parole, un entretien, un nouveau poste, une reprise après un congé, une reconversion, un déménagement : certaines étapes font monter l'appréhension bien avant le jour J. Ensemble, nous prenons le temps de préparer ce moment, pour l'aborder avec plus de calme et de confiance.",
+    "signs": [
+      "Appréhension qui monte plusieurs jours avant une échéance",
+      "Perte de moyens au moment de parler, de se présenter ou de se lancer",
+      "Sentiment de perdre ses repères pendant un changement"
+    ],
+    "statsASourcer": [],
+    "outcomes": [
+      "Aborder l'échéance avec plus de calme",
+      "Retrouver confiance en vos capacités",
+      "Traverser le changement à votre rythme"
+    ]
+  }
+]

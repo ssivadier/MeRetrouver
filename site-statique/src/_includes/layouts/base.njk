@@ -1,0 +1,18 @@
+<!DOCTYPE html>
+<html lang="{{ site.lang }}">
+<head>
+{% include "partials/head.njk" %}
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Aller au contenu principal</a>
+  {% include "partials/header.njk" %}
+  <main id="main-content">
+    {{ content | safe }}
+  </main>
+  {% include "partials/footer.njk" %}
+  <script src="{{ '/assets/js/main.js' | asset }}" defer></script>
+  {%- for script in scripts %}
+  <script src="{{ script | asset }}" defer></script>
+  {%- endfor %}
+</body>
+</html>

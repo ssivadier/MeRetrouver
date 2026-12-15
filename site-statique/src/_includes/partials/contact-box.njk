@@ -1,0 +1,13 @@
+{#- Bloc e-mail (+ téléphone si site.phone est renseigné) — page Contact et page Qui suis-je -#}
+<div class="contact-box">
+  {%- if site.phone %}
+  <div class="inset">
+    <p class="inset__title">Téléphone</p>
+    <p><a href="{{ site.phone | telHref }}">{{ site.phone }}</a></p>
+  </div>
+  {%- endif %}
+  <div class="inset">
+    <p class="inset__title">E-mail</p>
+    <p><a href="mailto:{{ site.email }}">{{ site.email }}</a></p>
+  </div>
+</div>

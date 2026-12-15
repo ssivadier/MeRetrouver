@@ -1,0 +1,79 @@
+{
+  "name": "Me Retrouver",
+  "tagline": "Hypnose & stress · Pessac",
+  "url": "https://meretrouver.fr",
+  "lang": "fr",
+  "locale": "fr_FR",
+  "description": "Praticien en hypnose à Pessac et 15 km alentour, pour le stress et la charge mentale du quotidien : séances à domicile en soirée et le samedi, ou en visio.",
+  "businessDescription": "Séances d'hypnose de détente et de gestion du stress pour les adultes qui jonglent entre travail et vie de famille : décrocher, mieux dormir, aborder une étape ou un changement.",
+  "author": "Sébastien Sivadier",
+  "phone": "",
+  "email": "contact@meretrouver.fr",
+  "bookingUrl": "",
+  "gaId": "",
+  "address": {
+    "streetAddress": "À définir",
+    "addressLocality": "Pessac",
+    "addressRegion": "Nouvelle-Aquitaine",
+    "postalCode": "33600",
+    "addressCountry": "FR"
+  },
+  "geo": {
+    "latitude": 44.8048,
+    "longitude": -0.6352
+  },
+  "areaServed": "Pessac et 15 km alentour (Mérignac, Talence, Gradignan, Bordeaux…), et en visio",
+  "priceRange": "70€",
+  "openingHours": [
+    "Tu,Th,Fr 18:00-21:00",
+    "Sa 09:00-18:00"
+  ],
+  "sameAs": [],
+  "youtube": "https://www.youtube.com/@meretrouver",
+  "themeColor": "#0d2c40",
+  "ogImage": "/assets/img/og-default.png",
+  "nav": [
+    {
+      "href": "/accompagnements/",
+      "label": "Accompagnements"
+    },
+    {
+      "href": "/tarifs/",
+      "label": "Tarifs"
+    },
+    {
+      "href": "/qui-suis-je/",
+      "label": "Qui suis-je"
+    },
+    {
+      "href": "/hypnose/",
+      "label": "L'hypnose"
+    },
+    {
+      "href": "/blog/",
+      "label": "Blog"
+    }
+  ],
+  "footerLinks": [
+    {
+      "href": "/contact/",
+      "label": "Contact"
+    },
+    {
+      "href": "/test-stress/",
+      "label": "Test de stress"
+    }
+  ],
+  "legalLinks": [
+    {
+      "href": "/mentions-legales/",
+      "label": "Mentions légales"
+    },
+    {
+      "href": "/politique-confidentialite/",
+      "label": "Politique de confidentialité"
+    }
+  ],
+  "disclaimer": "Cet accompagnement ne se substitue pas à un suivi médical ou psychologique si nécessaire.",
+  "footerNotice": "ce site a un but d'information et de mise en relation. Il ne remplace pas un avis médical, un suivi médical ou psychothérapeutique adapté à votre situation."
+}

@@ -1,0 +1,17 @@
+{
+  "name": "me-retrouver-site",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Site statique Me Retrouver (hypnothérapie, Pessac) — généré avec Eleventy, prêt pour l'hébergement OVH.",
+  "type": "module",
+  "scripts": {
+    "start": "eleventy --serve --quiet",
+    "build": "npm run clean && eleventy",
+    "clean": "node -e \"import('node:fs').then(fs => fs.rmSync('dist', { recursive: true, force: true }))\""
+  },
+  "engines": { "node": ">=18" },
+  "devDependencies": {
+    "@11ty/eleventy": "^3.0.0",
+    "image-size": "^1.1.1"
+  }
+}

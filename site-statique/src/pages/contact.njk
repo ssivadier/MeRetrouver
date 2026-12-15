@@ -1,0 +1,21 @@
+---
+layout: layouts/page.njk
+shell: shell--medium
+permalink: /contact/
+title: Contact — Praticien en hypnose à Pessac
+description: Prendre rendez-vous pour une séance d'hypnose et de gestion du stress, à domicile autour de Pessac ou en visio.
+schema: business
+---
+{% from "macros.njk" import ctaBlock, pageHeader %}
+
+{{ pageHeader(
+  "Contact",
+  "Prenez rendez-vous pour un accompagnement adapté à votre rythme",
+  "Vous pouvez me contacter " + ("par téléphone ou " if site.phone else "") + "par e-mail pour échanger sur votre besoin et découvrir si un accompagnement peut vous aider."
+) }}
+
+<section class="panel reveal" style="--reveal-delay:100ms">
+  {% include "partials/contact-box.njk" %}
+</section>
+
+{{ ctaBlock(site, cta, 150) }}

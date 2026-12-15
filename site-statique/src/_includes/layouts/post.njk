@@ -1,0 +1,43 @@
+---
+layout: layouts/base.njk
+shell: shell--narrow
+schema: article
+---
+{% from "macros.njk" import booking, band %}
+<div class="shell {{ shell }}">
+  {% call band("dusk", "b", "cream") %}
+  <header class="page-head">
+    <a href="/blog/" class="back-link">← Retour au blog</a>
+    <div class="meta">
+      <time datetime="{{ page.date | dateIso }}">{{ page.date | dateFr }}</time>
+      <span aria-hidden="true">·</span>
+      <span>{{ content | readingTime }}</span>
+    </div>
+    <h1 class="title-xl">{{ title }}</h1>
+    <p class="text text--lead">{{ description }}</p>
+  </header>
+  {% endcall %}
+
+  <article class="panel panel--stack reveal">
+    <div class="prose">
+      {{ content | safe }}
+    </div>
+
+    <section class="panel panel--center">
+      <p class="text">Vous vous reconnaissez dans cet article ? Un accompagnement peut vous aider.</p>
+      {{ booking(site) }}
+    </section>
+  </article>
+
+  {% set related = collections.posts | others(page.url) %}
+  {% if related.length %}
+  <section class="panel reveal" aria-labelledby="related-title">
+    <h2 id="related-title" class="title-lg" style="margin-bottom:1.5rem">À lire aussi</h2>
+    <div class="grid grid--2">
+      {% for post in related %}
+      {% include "partials/post-card.njk" %}
+      {% endfor %}
+    </div>
+  </section>
+  {% endif %}
+</div>

@@ -1,0 +1,36 @@
+---
+layout: layouts/page.njk
+shell: shell--medium
+permalink: /mentions-legales/
+title: Mentions légales
+description: Mentions légales du site Me Retrouver — éditeur, hébergement et propriété intellectuelle.
+---
+{% from "macros.njk" import pageHeader %}
+
+{{ pageHeader("Mentions légales", "Mentions légales", "Les informations ci-dessous constituent une base de mentions légales standard et seront complétées avec les données exactes lorsque vous les fournirez.") }}
+
+<section class="panel stack reveal" style="--reveal-delay:80ms">
+  <h2 class="title-lg">Éditeur du site</h2>
+  <ul class="stack-sm text">
+    <li>Nom / prénom : {{ legal.editor.name }}</li>
+    <li>Nom de l’activité / structure : {{ legal.editor.activity }}</li>
+    <li>Adresse : {{ legal.editor.address }}</li>
+    <li>SIRET : {{ legal.editor.siret }}</li>
+    <li>Code APE / activité : {{ legal.editor.ape }}</li>
+    <li>Contact : <a href="mailto:{{ site.email }}">{{ site.email }}</a></li>
+  </ul>
+</section>
+
+<section class="panel stack reveal" style="--reveal-delay:100ms">
+  <h2 class="title-lg">Hébergement</h2>
+  <ul class="stack-sm text">
+    <li>Hébergeur : {{ legal.host.name }}</li>
+    <li>Adresse : {{ legal.host.address }}</li>
+    <li>Site web : <a href="{{ legal.host.website }}" target="_blank" rel="noopener noreferrer">{{ legal.host.website }}</a></li>
+  </ul>
+</section>
+
+<section class="panel stack reveal" style="--reveal-delay:120ms">
+  <h2 class="title-lg">Propriété intellectuelle</h2>
+  <p class="text">L’ensemble des contenus présents sur ce site (textes, images, graphismes, logos, codes, mises en page) est protégé par le droit d’auteur. Toute reproduction, représentation ou utilisation sans autorisation préalable est interdite sauf exception prévue par la loi.</p>
+</section>

@@ -1,0 +1,82 @@
+{
+  "intro": "Un état de conscience modifié, très focalisé en vous, comme lorsque vous êtes plongé(e) dans un livre au point d'oublier ce qui vous entoure.",
+  "explain": {
+    "title": "Une explication simple",
+    "paragraphs": [
+      "Pendant la séance, vous restez conscient(e) et actif(ve). C'est vous qui cherchez en vous-même les ressources dont vous disposez déjà, et qui restent souvent en sommeil. Mon rôle est de vous inviter, par mes paroles et par les histoires que je raconte.",
+      "Face à un danger réel, votre système nerveux réagit fort, et c'est utile. Mais dans nos vies sur-stimulées, ce déséquilibre a parfois besoin d'aide pour revenir à la normale. Mon approche vise à le rééquilibrer naturellement."
+    ]
+  },
+  "feel": {
+    "title": "Ce qu'on ressent",
+    "paragraphs": [
+      "Les sensations sont propres à chacun et varient en fonction des jours, des humeurs… Mais ça reste un état de focalisation intense. Un peu comme quand on est absorbé par un livre et qu'on oublie tout ce qui nous entoure. Ici, l'objet de la focalisation, c'est l'espace de votre inconscient.",
+      "Comme l'esprit traite le réel et l'imaginaire de la même façon, tout ce qu'il produit pendant une séance d'hypnose est perçu comme réel. Et vous avez la liberté de le modeler comme vous voulez, grâce à votre imagination."
+    ]
+  },
+  "fears": {
+    "title": "Ce que l'hypnose respecte",
+    "items": [
+      {
+        "title": "Vous gardez le contrôle",
+        "short": "Vous restez conscient(e) à chaque étape.",
+        "long": "Vous restez conscient(e) à chaque étape. C'est d'ailleurs essentiel, puisque votre rôle dans l'hypnose thérapeutique est actif : c'est vous qui cherchez en vous-même les ressources cachées dont vous disposez."
+      },
+      {
+        "title": "Vous restez éveillé(e)",
+        "short": "Vous êtes très concentré(e), comme plongé(e) dans un livre.",
+        "long": "Vous êtes dans un état de conscience modifié, très focalisé en vous, comme lorsque vous êtes plongé(e) dans un livre au point d'oublier ce qui vous entoure."
+      },
+      {
+        "title": "Vous restez libre",
+        "short": "Vous restez libre d'accepter ou non chaque suggestion.",
+        "long": "Vous restez maître de vos décisions. Je vous invite, par mes paroles et par l'histoire que je raconte, mais vous êtes toujours libre d'accepter ou non chaque suggestion que je fais."
+      }
+    ]
+  },
+  "research": {
+    "title": "Ce que dit la recherche",
+    "text": "L'hypnose est bien plus qu'une impression : c'est une pratique étudiée par la recherche médicale, mesurable dans le cerveau et utilisée dans des hôpitaux. Quelques repères.",
+    "points": [
+      {
+        "figure": "79 %",
+        "text": "Sur l'anxiété, la personne suivie en hypnose est en moyenne moins anxieuse que 79 % des personnes du groupe témoin. L'effet se maintient au suivi.",
+        "source": "Méta-analyse de 17 essais, 2019"
+      },
+      {
+        "figure": "54 %",
+        "text": "Plus de la moitié des effets mesurés par les études d'hypnose sont d'ampleur moyenne ou forte.",
+        "source": "Synthèse de 49 méta-analyses et 261 études, 2023"
+      },
+      {
+        "figure": "Inserm",
+        "text": "Un intérêt thérapeutique reconnu pour la douleur, l'anesthésie et le syndrome du côlon irritable. À l'hôpital, l'hypnose accompagne déjà des soins.",
+        "source": "Rapport Inserm, 2015"
+      }
+    ],
+    "note": "Elle donne ses meilleurs résultats associée à un accompagnement psychologique, c'est la logique d'un suivi en plusieurs séances. Chacun y répond à son rythme : la première séance sert à voir si cela vous convient.",
+    "links": [
+      {
+        "label": "Fiche du ministère de la Santé, d'après l'Inserm",
+        "href": "https://www.sante.fr/etat-des-lieux-lhypnose"
+      },
+      {
+        "label": "Synthèse de 49 méta-analyses (2023)",
+        "href": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10807512/"
+      },
+      {
+        "label": "Méta-analyse sur l'anxiété (2019)",
+        "href": "https://pubmed.ncbi.nlm.nih.gov/31251710/"
+      },
+      {
+        "label": "Hypnose et cerveau : revue de 40 études d'imagerie (2022)",
+        "href": "https://doi.org/10.3390/brainsci12010108"
+      }
+    ]
+  },
+  "cta": {
+    "title": "Prêt à faire le premier pas ?",
+    "text": "Une première séance pour faire le point, à {price}. Vous verrez si cette approche peut vous aider.",
+    "textNoPrice": "Une première séance pour faire le point. Vous verrez si cette approche peut vous aider."
+  }
+}

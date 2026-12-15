@@ -1,0 +1,66 @@
+{#- =====================================================================
+    Petits blocs réutilisables. Utilisation dans une page :
+      {% from "macros.njk" import booking, ctaBlock, band, pageHeader, portrait %}
+      {{ booking(site) }}                  → bouton « Prendre RDV » (agenda en ligne si bookingUrl est renseigné dans site.json, sinon page Contact)
+      {% call band("cream", "b", "deep") %}…{% endcall %}
+                                           → zone pleine largeur. tone : dusk | cream | deep. Vague de fin : forme a|b|c, couleur de la zone suivante (cream | deep | closing)
+      {{ pageHeader("Rubrique", "Titre", "Texte") }}   → bande bleue de début de page (le menu se pose dessus)
+      {{ portrait(about.photo) }}          → photo ronde entourée de cercles
+      {{ ctaBlock(site, cta) }}            → bande d'appel à l'action de fin de page (title, accent?, text)
+    ===================================================================== -#}
+
+{% macro booking(site, extraClass="") -%}
+{%- if site.bookingUrl -%}
+<a class="btn btn--primary {{ extraClass }}" href="{{ site.bookingUrl }}" target="_blank" rel="noopener noreferrer" data-booking>Prendre RDV</a>
+{%- else -%}
+<a class="btn btn--primary {{ extraClass }}" href="/contact/" data-booking>Prendre RDV</a>
+{%- endif -%}
+{%- endmacro %}
+
+{% macro band(tone, wave="", to="", cls="") -%}
+<section class="band band--{{ tone }}{% if cls %} {{ cls }}{% endif %}"{% if wave %} data-wave="{{ wave }}" data-wave-to="{{ to }}"{% endif %}>
+  <div class="wrap">
+    {{ caller() }}
+  </div>
+</section>
+{%- endmacro %}
+
+{% macro pageHeader(eyebrow, title, text="") -%}
+{% call band("dusk", "b", "cream") %}
+<div class="page-head">
+  <p class="eyebrow">{{ eyebrow }}</p>
+  <h1 class="title-xl">{{ title }}</h1>
+  {%- if text %}
+  <p class="text text--lead">{{ text }}</p>
+  {%- endif %}
+</div>
+{% endcall %}
+{%- endmacro %}
+
+{% macro portrait(photo, caption="") -%}
+<figure class="portrait-wrap">
+  <div class="portrait">
+    <span class="portrait__ring" style="--k:1.167" aria-hidden="true"></span>
+    <span class="portrait__ring" style="--k:1.333;--d:-1.5s" aria-hidden="true"></span>
+    <span class="portrait__ring" style="--k:1.5;--d:-3s" aria-hidden="true"></span>
+    <img src="{{ photo.src }}" alt="{{ photo.alt }}" width="{{ photo.width }}" height="{{ photo.height }}" fetchpriority="high">
+  </div>
+  {%- if caption %}
+  <figcaption>{{ caption }}</figcaption>
+  {%- endif %}
+</figure>
+{%- endmacro %}
+
+{#- Bande de fin de page. wave=false quand la zone précédente est déjà sombre (accueil). -#}
+{% macro ctaBlock(site, content, delay=0, wave=true) -%}
+<section class="band band--closing"{% if wave %} data-wave-top{% endif %}>
+  <div class="wrap">
+    <div class="cta reveal" style="--reveal-delay:{{ delay }}ms">
+      <h2 class="title-lg">{{ content.title }}{% if content.accent %} <em>{{ content.accent }}</em>{% endif %}</h2>
+      <p class="text">{{ content.text }}</p>
+      {{ booking(site) }}
+      <p class="text--faint">{{ site.disclaimer }}</p>
+    </div>
+  </div>
+</section>
+{%- endmacro %}

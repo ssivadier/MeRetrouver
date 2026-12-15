@@ -1,0 +1,79 @@
+---
+layout: layouts/page.njk
+permalink: /
+title: "Hypnose, stress et charge mentale à Pessac, à domicile ou en visio"
+seoTitle: "Hypnose, stress et charge mentale à Pessac"
+description: "Praticien en hypnose à Pessac : souffler entre travail et vie de famille, mieux dormir, aborder une étape. Séances chez vous le soir et le samedi, ou en visio, 70 €."
+schema: localBusiness
+scripts:
+  - /assets/js/breathing.js
+---
+{% from "macros.njk" import booking, ctaBlock, band, portrait %}
+
+{#- 1. Premier écran : qui, quoi, où, combien -#}
+{% call band("dusk", "a", "cream") %}
+<section class="hero">
+  <div class="hero__body">
+    <h1 class="hero__title">
+      <span class="eyebrow">{{ home.hero.eyebrow }}</span><span class="sr-only"> : </span>
+      <span class="hero__headline">{{ home.hero.headline }} <em>{{ home.hero.accent }}</em>.</span>
+    </h1>
+    <p class="text hero__text">{{ home.hero.text }}</p>
+    <div class="actions">
+      {{ booking(site) }}
+      <a href="/test-stress/" class="btn btn--secondary">Estimer mon niveau de stress</a>
+    </div>
+    <ul class="chips">
+      <li class="chip">{{ home.hero.priceLabel }}{% if pricing.showPrices %} · {{ pricing.sessionPrice | euro }}{% endif %}</li>
+      <li class="chip">{{ home.hero.where }}</li>
+    </ul>
+  </div>
+  {{ portrait(about.photo, home.hero.caption) }}
+</section>
+{% endcall %}
+
+{#- 2. Je me reconnais (les signes viennent de services.json : une seule source) -#}
+{% call band("cream", "b", "deep") %}
+<div class="reveal">
+  <h2 class="title-lg">{{ home.situations.title }}</h2>
+</div>
+<div class="signs">
+  {%- for card in home.situations.cards %}
+  <article class="sign reveal" style="--reveal-delay:{{ loop.index0 * 90 }}ms">
+    <h3 class="title-md">{{ card.title }}</h3>
+    <p class="text">{{ card.text }}</p>
+    {%- for service in services %}{% if service.anchor == card.anchor %}
+    <ul class="sign__list">
+      {%- for sign in service.signs %}
+      <li>{{ sign }}</li>
+      {%- endfor %}
+    </ul>
+    {%- endif %}{% endfor %}
+    <a class="card__more" href="/accompagnements/#{{ card.anchor }}">{{ card.link }} →</a>
+  </article>
+  {%- endfor %}
+</div>
+{% endcall %}
+
+{#- 3. Ce qu'on ressent : rassurer sur l'hypnose + respiration guidée (textes dans hypnose.json et home.json) -#}
+{% call band("deep", "c", "closing") %}
+<div class="ressent">
+  <div class="ressent__body reveal">
+    <p class="eyebrow">{{ home.feel.eyebrow }}</p>
+    <h2 class="title-lg">{{ hypnose.feel.title }}</h2>
+    {%- for p in home.feel.paragraphs %}
+    <p class="text">{{ p }}</p>
+    {%- endfor %}
+    <ul class="ressent__list">
+      {%- for fear in hypnose.fears.items %}
+      <li>{{ fear.title }}</li>
+      {%- endfor %}
+    </ul>
+    <p><a class="card__more" href="/hypnose/">{{ home.feel.link }} →</a></p>
+  </div>
+  {% include "partials/breathing.njk" %}
+</div>
+{% endcall %}
+
+{#- 4. Appel final -#}
+{{ ctaBlock(site, cta, 0, false) }}

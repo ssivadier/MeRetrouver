@@ -1,0 +1,54 @@
+---
+layout: layouts/page.njk
+permalink: /test-stress/
+breadcrumb: Test de stress
+title: Test de stress en ligne — Évaluez votre niveau
+description: Évaluez votre niveau de stress en 6 questions. Un outil gratuit pour prendre conscience de votre état et envisager un accompagnement à Pessac.
+scripts:
+  - /assets/js/stress-test.js
+---
+{% from "macros.njk" import booking, pageHeader %}
+{%- set max = stressTest.questions.length * 4 %}
+
+{{ pageHeader(stressTest.eyebrow, stressTest.title, stressTest.intro) }}
+
+<div class="stack">
+  <form id="stress-form" class="stack" novalidate>
+    {%- for question in stressTest.questions %}
+    {%- set qi = loop.index0 %}
+    <fieldset class="question">
+      <legend><span class="question__num">{{ loop.index }}.</span>{{ question }}</legend>
+      <div class="choices">
+        {%- for label in stressTest.labels %}
+        <label class="choice">
+          <input type="radio" name="q{{ qi }}" value="{{ loop.index0 }}" required>
+          <span>{{ loop.index0 }} — {{ label }}</span>
+        </label>
+        {%- endfor %}
+      </div>
+    </fieldset>
+    {%- endfor %}
+
+    <button type="submit" id="stress-submit" class="btn btn--primary" disabled style="margin-top:.5rem">Voir mon résultat</button>
+  </form>
+
+  <section id="stress-result" class="panel stack result" data-tone="low" tabindex="-1" aria-live="polite" hidden style="margin-top:2.5rem">
+    <div class="stack-sm">
+      <p class="eyebrow">Votre résultat</p>
+      <p class="result__score" data-score>0 / {{ max }}</p>
+      <p class="result__label" data-label></p>
+    </div>
+    <div class="meter" role="progressbar" aria-valuemin="0" aria-valuemax="{{ max }}" aria-valuenow="0" aria-label="Score de stress">
+      <div class="meter__bar"></div>
+    </div>
+    <div class="meter-scale" aria-hidden="true"><span>0</span><span class="line"></span><span>{{ max }}</span></div>
+    <p class="text" data-description></p>
+    <p class="text--faint">{{ stressTest.disclaimer }}</p>
+    <div class="actions">
+      {{ booking(site) }}
+      <button type="button" id="stress-retry" class="btn btn--deep">Refaire le test</button>
+    </div>
+  </section>
+</div>
+
+<script type="application/json" id="stress-config">{{ { levels: stressTest.levels, max: max } | json | safe }}</script>

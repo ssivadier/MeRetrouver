@@ -1,0 +1,31 @@
+{
+  "name": "Sébastien Sivadier",
+  "role": "Praticien en hypnose, pour le stress et la charge mentale du quotidien, à Pessac et environs",
+  "lead": "L'humain et le fonctionnement de l'esprit m'ont toujours passionné. Dans sa complexité, sa richesse, dans notre rapport au réel. Aujourd'hui j'ai la chance de vous accompagner avec bienveillance et en toute confiance, à découvrir ensemble vos ressources intérieures, pour avancer.",
+  "photo": {
+    "src": "/assets/img/photo-profil.webp",
+    "alt": "Portrait de Sébastien Sivadier",
+    "width": 480,
+    "height": 640
+  },
+  "whyThisPath": {
+    "title": "Pourquoi j’ai choisi cette voie",
+    "intro": "Cadre supérieur dans une multinationale, j'ai moi-même connu des moments de doute, de stress, de surmenage... J'ai alors réalisé que ma situation professionnelle s'éloignait de mes aspirations, mes attentes. C'est naturellement que j'ai voulu aider les autres et accompagner les personnes en quête de sens, à se retrouver. J'ai donc cherché à me former à l'hypnose comme outil, pour aider celles et ceux qui vivent ce que j'ai vécu à faire redescendre la pression et à retrouver un équilibre.",
+    "points": [
+      "Père de 5 enfants, je connais la charge mentale associée à une famille nombreuse, aux sollicitations constantes et à la logistique qui va avec.",
+      "J'ai encadré des équipes de plus de 100 personnes sur plusieurs années, géré des programmes stratégiques avec des budgets de plusieurs dizaines de millions d'€.",
+      "J'ai toujours eu cet effet d'une présence apaisante auprès des gens. Ça m'a servi dans la gestion de conflits d'équipes et aujourd'hui dans mon activité d'accompagnement."
+    ]
+  },
+  "formation": {
+    "title": "Mon parcours",
+    "bullets": [
+      "Praticien en hypnose ericksonienne, formation de 330 heures (FPS)",
+      "Directeur de projets en entreprise"
+    ],
+    "paragraphs": [
+      "Plus de vingt ans en entreprise m'ont appris à écouter, à faire baisser la tension dans les moments difficiles, et à reconnaître le stress quand il s'installe, chez les autres comme chez moi.",
+      "J'ai ensuite choisi une formation longue à l'hypnose ericksonienne (environ 330 heures), plutôt qu'un stage de quelques jours, pour apprendre à m'adapter à chaque personne au lieu de dérouler un script."
+    ]
+  }
+}

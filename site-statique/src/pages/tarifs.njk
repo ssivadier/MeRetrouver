@@ -1,0 +1,102 @@
+---
+layout: layouts/page.njk
+permalink: /tarifs/
+eleventyComputed:
+  title: >-
+    {{ "Tarifs des séances d'hypnose à Pessac — " ~ pricing.sessionPrice ~ " €" if pricing.showPrices else "Tarifs des séances d'hypnose à Pessac" }}
+  description: >-
+    {{ (("Séance d'hypnose à " ~ pricing.sessionPrice ~ " € à Pessac. ") if pricing.showPrices else "Séances d'hypnose à Pessac. ") | safe }}Prise en charge possible par certaines mutuelles, selon votre contrat. Séances à domicile ou en visio.
+schema: service
+---
+{% from "macros.njk" import booking, ctaBlock, pageHeader %}
+{%- set pkg = pricing.package %}
+{%- set accents = ["peach", "mauve", "blue"] %}
+
+{{ pageHeader("Tarifs", "Tarifs des séances d'hypnose à Pessac", "Comment se déroulent les séances, ce qu'elles comprennent et" + (" combien elles coûtent." if pricing.showPrices else " leur tarif, bientôt disponible.")) }}
+
+<section class="panel panel--stack reveal" style="--reveal-delay:50ms">
+  {% include "partials/process.njk" %}
+</section>
+
+<section class="panel panel--stack reveal" style="--reveal-delay:80ms">
+  <h2 class="eyebrow eyebrow--heading">Ce que comprend chaque séance</h2>
+  <div class="grid grid--3">
+    {%- for item in pricing.benefits %}
+    <article class="card card--{{ accents[loop.index0 % 3] }}">
+      <h3 class="title-md">{{ item.title }}</h3>
+      <p class="text text--sm">{{ item.description }}</p>
+    </article>
+    {%- endfor %}
+  </div>
+</section>
+
+<section class="panel split reveal" style="--reveal-delay:100ms">
+  <div class="stack-sm">
+    <h2 class="eyebrow">Remboursement possible</h2>
+    <p class="text"><mark>Certaines mutuelles remboursent</mark> une partie des séances d'hypnose, selon votre contrat : renseignez-vous auprès de la vôtre.</p>
+  </div>
+  <div class="stack-sm">
+    <h2 class="eyebrow">Où se déroule la séance</h2>
+    <ul class="dot-list text">
+      {%- for item in pricing.modalities %}
+      <li>{{ item }}</li>
+      {%- endfor %}
+    </ul>
+  </div>
+</section>
+
+<section class="panel panel--stack reveal" style="--reveal-delay:120ms">
+  <h2 class="eyebrow eyebrow--heading">Questions fréquentes</h2>
+  <div class="faq">
+    {%- for item in pricing.faq %}
+    <details>
+      <summary>{{ item.question }}</summary>
+      <p class="text text--sm">{{ item.answer }}</p>
+    </details>
+    {%- endfor %}
+  </div>
+</section>
+
+{%- if pricing.showPackage and pricing.showPrices %}
+<section class="panel panel--stack reveal" style="--reveal-delay:140ms">
+  <article class="card card--peach card--thick" style="gap:1rem">
+    <span class="badge">Économisez {{ pkg.savings | euro }}</span>
+    <p class="eyebrow eyebrow--accent">{{ pkg.name }}</p>
+    <div class="price-line">
+      <p class="price price--card">{{ pkg.price | euro }}</p>
+      <p class="text text--sm">/ {{ pkg.sessions }} séances d'1 heure</p>
+    </div>
+    <p class="text text--sm">
+      <span class="strike">{{ pkg.sessions }}&nbsp;×&nbsp;{{ pricing.sessionPrice | euro }} = {{ (pkg.sessions * pricing.sessionPrice) | euro }}</span>
+      <span class="save"> soit {{ pkg.perSession | euro }} la séance (-{{ pkg.savingsPercent }}&nbsp;%)</span>
+    </p>
+    <p class="text text--sm">{{ pkg.tagline }}</p>
+    <div>{{ booking(site) }}</div>
+  </article>
+  <div class="stack-sm">
+    <h2 class="eyebrow eyebrow--heading">Le déroulement du parcours</h2>
+  </div>
+  <ol class="grid grid--2" style="gap:1rem">
+    {%- for step in pkg.steps %}
+    <li class="card card--row card--{{ accents[loop.index0 % 3] }}">
+      <span class="step__num">{{ loop.index }}</span>
+      <p class="text text--sm">{{ step }}</p>
+    </li>
+    {%- endfor %}
+  </ol>
+</section>
+{%- endif %}
+
+{%- if pricing.showPrices %}
+<section class="panel panel--center reveal" style="--reveal-delay:150ms" id="tarif">
+  <p class="eyebrow">Tarif</p>
+  <div class="price-line" style="justify-content:center">
+    <p class="price price--card">{{ pricing.sessionPrice | euro }}</p>
+    <p class="text text--sm">la séance d'1 heure</p>
+  </div>
+  <p class="text text--sm max-w-xl">Idéal pour commencer ou avancer à votre rythme. Chaque séance est payée séparément.</p>
+</section>
+{%- endif %}
+
+{%- set tarifsCta = { title: "Prêt à faire le premier pas ?", text: "Prenez rendez-vous pour une première séance. C'est un moment d'échange pour voir si cette approche peut vous aider." } %}
+{{ ctaBlock(site, tarifsCta, 200) }}

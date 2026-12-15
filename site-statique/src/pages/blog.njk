@@ -1,0 +1,32 @@
+---
+layout: layouts/page.njk
+permalink: /blog/
+title: "Blog : stress, sommeil et hypnose"
+description: Conseils et exercices pour mieux gérer le stress du quotidien.
+---
+{% from "macros.njk" import pageHeader %}
+{%- set posts = collections.posts %}
+
+{{ pageHeader("Blog", "Articles et ressources", "Conseils et exercices pour mieux gérer le stress du quotidien, le sommeil et les périodes chargées.") }}
+
+<section class="stack reveal">
+  {%- if posts.length == 0 %}
+  <p class="text">Le blog arrive bientôt. Revenez prochainement !</p>
+  {%- else %}
+  <div class="stack" style="--gap:1rem">
+    {%- set post = posts[0] %}
+    {%- set featured = true %}
+    {% include "partials/post-card.njk" %}
+    {%- set featured = false %}
+    {%- if posts.length > 1 %}
+    <div class="grid grid--2" style="gap:1rem">
+      {%- for post in posts %}
+      {%- if not loop.first %}
+      {% include "partials/post-card.njk" %}
+      {%- endif %}
+      {%- endfor %}
+    </div>
+    {%- endif %}
+  </div>
+  {%- endif %}
+</section>

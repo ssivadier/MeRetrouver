@@ -1,0 +1,15 @@
+{#- Déroulement des séances : données dans pricing.json (process). Utilisé par Tarifs et L'hypnose. -#}
+{%- set accents = ["peach", "mauve", "blue"] %}
+<div class="stack-sm">
+  <h2 class="eyebrow eyebrow--heading">{{ pricing.process.title }}</h2>
+  <p class="text max-w-2xl">{{ pricing.process.intro }}</p>
+</div>
+<ol class="grid grid--2" style="gap:1.5rem">
+  {%- for step in pricing.process.steps %}
+  <li class="card card--{{ accents[loop.index0 % 3] }}" style="gap:.75rem">
+    <p class="eyebrow">{% if not hideNumbers %}{{ loop.index }}. {% endif %}{{ step.label }}</p>
+    <h3 class="title-md">{{ step.title }}</h3>
+    <p class="text text--sm">{{ step.text }}</p>
+  </li>
+  {%- endfor %}
+</ol>

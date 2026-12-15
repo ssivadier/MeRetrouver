@@ -1,0 +1,62 @@
+{#- seoTitle (facultatif, front matter) : titre court pour Google, ≤ 46 caractères. À défaut, title est utilisé. -#}
+{%- set metaTitle = seoTitle or title -%}
+{%- set fullTitle = (metaTitle ~ " | " ~ site.name) if metaTitle else site.name -%}
+{%- set metaDescription = description or site.description -%}
+{%- set canonical = page.url | absoluteUrl(site.url) -%}
+{%- set shareImage = (image or site.ogImage) | absoluteUrl(site.url) -%}
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>{{ fullTitle }}</title>
+  <meta name="description" content="{{ metaDescription }}">
+{%- if noindex %}
+  <meta name="robots" content="noindex, follow">
+{%- else %}
+  <meta name="robots" content="index, follow, max-image-preview:large">
+  <link rel="canonical" href="{{ canonical }}">
+{%- endif %}
+  <meta name="theme-color" content="{{ site.themeColor }}">
+  <meta name="author" content="{{ site.author }}">
+
+  <!-- Réseaux sociaux (Open Graph / Twitter) -->
+  <meta property="og:type" content="{{ 'article' if schema == 'article' else 'website' }}">
+  <meta property="og:site_name" content="{{ site.name }}">
+  <meta property="og:locale" content="{{ site.locale }}">
+  <meta property="og:title" content="{{ fullTitle }}">
+  <meta property="og:description" content="{{ metaDescription }}">
+  <meta property="og:url" content="{{ canonical }}">
+  <meta property="og:image" content="{{ shareImage }}">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="{{ site.name }} — {{ site.tagline }}">
+{%- if schema == 'article' %}
+  <meta property="article:published_time" content="{{ page.date | dateIso }}">
+  <meta property="article:author" content="{{ site.author }}">
+{%- endif %}
+  <meta name="twitter:card" content="summary_large_image">
+
+  <!-- Icônes -->
+  <link rel="icon" href="/favicon.ico" sizes="48x48">
+  <link rel="icon" type="image/png" href="{{ '/assets/img/icon-192.png' }}" sizes="192x192">
+  <link rel="apple-touch-icon" href="/apple-touch-icon.png">
+
+  <!-- Performances : polices et feuille de style -->
+  <link rel="preload" href="/assets/fonts/dm-sans-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="/assets/fonts/newsreader-latin-opsz-normal.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="{{ '/assets/css/main.css' | asset }}">
+  <script>document.documentElement.classList.add('js')</script>
+
+  <!-- Navigation instantanée : les navigateurs compatibles préchargent la page au survol -->
+  <script type="speculationrules">{"prefetch":[{"where":{"and":[{"href_matches":"/*"},{"not":{"href_matches":"/assets/*"}}]},"eagerness":"moderate"}]}</script>
+
+  {% jsonld %}
+{%- if site.gaId %}
+
+  <!-- Google Analytics 4 -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id={{ site.gaId }}"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', '{{ site.gaId }}');
+  </script>
+{%- endif %}

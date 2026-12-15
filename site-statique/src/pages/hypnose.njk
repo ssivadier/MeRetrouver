@@ -1,0 +1,69 @@
+---
+layout: layouts/page.njk
+permalink: /hypnose/
+title: Comment fonctionne l'hypnose ? Séance d'hypnose à Pessac
+seoTitle: "Comment fonctionne l'hypnose ? Séance à Pessac"
+description: Comment fonctionne l'hypnose, ce qu'on ressent, ce qu'elle respecte et ce que dit la recherche. Le déroulement d'une séance d'hypnose (ce qu'on appelle souvent l'hypnothérapie) à Pessac.
+shell: shell--flat
+---
+{% from "macros.njk" import ctaBlock, pageHeader %}
+{%- set accents = ["peach", "mauve", "blue"] %}
+
+{{ pageHeader("L'hypnose", "Comment fonctionne l'hypnose ?", hypnose.intro) }}
+
+<section class="panel reveal" style="--reveal-delay:80ms">
+  <div class="grid grid--2" style="gap:2.5rem">
+    <div class="stack-sm">
+      <h2 class="title-lg">{{ hypnose.explain.title }}</h2>
+      {%- for p in hypnose.explain.paragraphs %}
+      <p class="text">{{ p }}</p>
+      {%- endfor %}
+    </div>
+    <div class="stack-sm">
+      <h2 class="title-lg">{{ hypnose.feel.title }}</h2>
+      {%- for p in hypnose.feel.paragraphs %}
+      <p class="text">{{ p }}</p>
+      {%- endfor %}
+    </div>
+  </div>
+</section>
+
+<section class="panel panel--stack reveal" style="--reveal-delay:100ms">
+  <h2 class="title-lg">{{ hypnose.fears.title }}</h2>
+  <div class="grid grid--3">
+    {%- for fear in hypnose.fears.items %}
+    <article class="card card--{{ accents[loop.index0 % 3] }} card--thick">
+      <h3 class="title-md">{{ fear.title }}</h3>
+      <p class="text text--sm">{{ fear.long }}</p>
+    </article>
+    {%- endfor %}
+  </div>
+</section>
+
+<section class="panel panel--deep panel--stack reveal" id="recherche" style="--reveal-delay:120ms; scroll-margin-top:6rem">
+  <h2 class="title-lg">{{ hypnose.research.title }}</h2>
+  <p class="text max-w-2xl">{{ hypnose.research.text }}</p>
+  <ul class="proofs">
+    {%- for point in hypnose.research.points %}
+    <li class="proof">
+      <span class="proof__figure">{{ point.figure }}</span>
+      <p class="proof__text">{{ point.text }}</p>
+      <span class="proof__source">{{ point.source }}</span>
+    </li>
+    {%- endfor %}
+  </ul>
+  <p class="text max-w-2xl">{{ hypnose.research.note }}</p>
+  <ul class="actions panel__links">
+    {%- for link in hypnose.research.links %}
+    <li><a class="card__more" href="{{ link.href }}" target="_blank" rel="noopener noreferrer">{{ link.label }} →</a></li>
+    {%- endfor %}
+  </ul>
+</section>
+
+<section class="panel panel--stack reveal" style="--reveal-delay:140ms">
+  {%- set hideNumbers = true %}
+  {% include "partials/process.njk" %}
+</section>
+
+{%- set hypnoseCta = { title: hypnose.cta.title, text: (hypnose.cta.text | replace("{price}", pricing.sessionPrice | euro)) if pricing.showPrices else hypnose.cta.textNoPrice } %}
+{{ ctaBlock(site, hypnoseCta, 160) }}

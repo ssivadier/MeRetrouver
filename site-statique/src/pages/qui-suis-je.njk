@@ -1,0 +1,49 @@
+---
+layout: layouts/page.njk
+permalink: /qui-suis-je/
+title: Praticien en hypnose à Pessac — Sébastien Sivadier
+description: "Sébastien Sivadier, praticien en hypnose à Pessac. Vie professionnelle prenante et famille nombreuse : je me suis formé à l'hypnose pour accompagner le stress et la charge mentale du quotidien."
+---
+{% from "macros.njk" import ctaBlock, band, portrait %}
+
+{% call band("dusk", "b", "cream") %}
+<div class="profile">
+  {{ portrait(about.photo) }}
+  <div class="stack-sm">
+    <p class="eyebrow">Qui suis-je</p>
+    <h1 class="title-xl">{{ about.name }}</h1>
+    <p class="text text--lead">{{ about.role }}</p>
+    <p class="text">{{ about.lead }}</p>
+  </div>
+</div>
+{% endcall %}
+
+<section class="panel panel--stack reveal" style="--reveal-delay:80ms">
+  <h2 class="title-lg">{{ about.whyThisPath.title }}</h2>
+  <p class="text">{{ about.whyThisPath.intro }}</p>
+  <div class="grid grid--3">
+    {%- set accents = ["peach", "mauve", "blue"] %}
+    {%- for point in about.whyThisPath.points %}
+    <div class="card card--{{ accents[loop.index0 % 3] }} text">{{ point }}</div>
+    {%- endfor %}
+  </div>
+</section>
+
+<section class="panel panel--stack reveal" style="--reveal-delay:150ms">
+  <h2 class="title-lg">{{ about.formation.title }}</h2>
+  {%- for para in about.formation.paragraphs %}
+  <p class="text">{{ para }}</p>
+  {%- endfor %}
+  <ul class="dot-list text text--sm">
+    {%- for item in about.formation.bullets %}
+    <li>{{ item }}</li>
+    {%- endfor %}
+  </ul>
+</section>
+
+{{ ctaBlock(site, cta, 175) }}
+
+<section class="panel reveal" style="--reveal-delay:200ms">
+  <h2 class="title-lg" style="margin-bottom:1rem">Contact</h2>
+  {% include "partials/contact-box.njk" %}
+</section>
