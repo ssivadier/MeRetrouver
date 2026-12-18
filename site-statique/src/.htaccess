@@ -9,6 +9,7 @@ ErrorDocument 404 /404.html
 AddDefaultCharset UTF-8
 AddType font/woff2 .woff2
 AddType image/webp .webp
+AddType "text/vcard; charset=utf-8" .vcf
 
 # ── Redirections : une seule adresse officielle (https://meretrouver.fr) ─────
 # http://… et www.… renvoient en 301 vers https://meretrouver.fr (même page).
@@ -19,6 +20,10 @@ AddType image/webp .webp
   RewriteCond %{HTTPS} !=on [OR]
   RewriteCond %{HTTP_HOST} ^www\. [NC]
   RewriteRule ^ https://meretrouver.fr%{REQUEST_URI} [L,R=301]
+
+  # Adresse courte de la carte (tag NFC et QR code) : /c et /c/ affichent /c.html,
+  # sans redirection. Adresse imprimée dans les cartes : ne pas la changer.
+  RewriteRule ^c/?$ /c.html [L]
 </IfModule>
 
 # ── En-têtes de sécurité ─────────────────────────────────────────────────────

@@ -1,0 +1,20 @@
+---
+permalink: /contact.vcf
+eleventyExcludeFromCollections: true
+---
+{#- Fiche contact téléchargée depuis /c (carte NFC et QR code). Données reprises de _data/site.json. -#}
+{%- set parts = site.author.split(" ") -%}
+BEGIN:VCARD
+VERSION:3.0
+N:{{ parts | last }};{{ parts | first }};;;
+FN:{{ site.author }}
+ORG:{{ site.name | safe }}
+TITLE:{{ site.tagline | safe }}
+EMAIL;TYPE=INTERNET:{{ site.email }}
+{%- if site.phone %}
+TEL;TYPE=CELL:{{ site.phone }}
+{%- endif %}
+URL:{{ site.url }}
+ADR;TYPE=WORK:;;;{{ site.address.addressLocality }};;{{ site.address.postalCode }};France
+NOTE:Séances à domicile autour de {{ site.address.addressLocality }} ou en visio.{% if site.preLaunch and site.preLaunch.active %} Ouverture des rendez-vous en {{ site.preLaunch.opening }}.{% endif %}
+END:VCARD

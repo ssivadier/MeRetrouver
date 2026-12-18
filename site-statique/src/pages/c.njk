@@ -1,0 +1,48 @@
+---
+layout: layouts/page.njk
+permalink: /c.html
+title: Gardez mon contact
+description: Le contact de Me Retrouver, hypnose et stress à Pessac, en un geste.
+noindex: true
+noBreadcrumb: true
+eleventyExcludeFromCollections: true
+scripts:
+  - /assets/js/breathing.js
+---
+{#- Page ouverte par la carte (tag NFC et QR code) : https://meretrouver.fr/c
+    L'adresse courte /c est servie par une réécriture dans src/.htaccess (sans redirection).
+    Ne pas changer l'adresse : elle est imprimée dans les cartes. -#}
+{% from "macros.njk" import band, booking, pageHeader %}
+
+{{ pageHeader(
+  "Me Retrouver",
+  "Merci pour cette rencontre",
+  "Hypnose et gestion du stress du quotidien, à Pessac et 15 km alentour : à domicile le soir et le samedi, ou en visio."
+) }}
+
+{% call band("cream", "b", "deep") %}
+<div class="panel stack reveal" style="--reveal-delay:80ms">
+  <div class="actions">
+    <a class="btn btn--primary" href="/contact.vcf" download="Me-Retrouver.vcf">Ajouter à mes contacts</a>
+    {%- if site.preLaunch and site.preLaunch.active %}
+    <a class="btn btn--secondary" href="mailto:{{ site.email }}?subject={{ site.preLaunch.subject | urlencode }}" data-booking>{{ site.preLaunch.label }}</a>
+    {%- else %}
+    {{ booking(site) }}
+    {%- endif %}
+  </div>
+  {%- if site.preLaunch and site.preLaunch.active %}
+  <p class="text">Les rendez-vous ouvrent en {{ site.preLaunch.opening }}. Écrivez-moi dès maintenant : je vous préviens de l'ouverture.</p>
+  {%- endif %}
+  {% include "partials/contact-box.njk" %}
+</div>
+{% endcall %}
+
+{% call band("deep", "c", "closing") %}
+<div class="stack">
+  {% include "partials/breathing.njk" %}
+  <div class="actions">
+    <a class="btn btn--secondary" href="/test-stress/">Estimer mon niveau de stress</a>
+    <a class="btn btn--secondary" href="/">Découvrir le site</a>
+  </div>
+</div>
+{% endcall %}
