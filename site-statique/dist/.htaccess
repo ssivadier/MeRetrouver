@@ -3,7 +3,7 @@
 # Ce fichier est copié à la racine de dist/ à chaque build : le modifier ICI (src/.htaccess).
 # =============================================================================
 
-Options -Indexes
+Options -Indexes -MultiViews
 DirectoryIndex index.html
 ErrorDocument 404 /404.html
 AddDefaultCharset UTF-8
